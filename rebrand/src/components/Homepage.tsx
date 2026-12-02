@@ -8,7 +8,6 @@ import ScrollProgress from "./ScrollProgress";
 import FeaturePanel from "./FeaturePanel";
 import HeaderDropdown from "./HeaderDropdown";
 import { useSectionReveal } from "./useSectionReveal";
-import { useSectionScroll } from "./useSectionScroll";
 type Panel =
   | { kind: "solution" | "project"; index: number }
   | {
@@ -30,7 +29,6 @@ export default function Homepage() {
   const [panel, setPanel] = useState<Panel | null>(null);
   const [selectedSolution,setSelectedSolution]=useState<number|null>(null);
   const [selectedIndustry,setSelectedIndustry]=useState<number|null>(null);
-  useSectionScroll(menu || panel !== null);
   useSectionReveal();
   const [saved, setSaved] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
