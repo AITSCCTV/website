@@ -5,7 +5,7 @@ export function useSectionReveal() {
   useEffect(() => {
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
     const targets = Array.from(document.querySelectorAll<HTMLElement>('.feature-image, .feature-copy > *, .project-intro > *, .project-card, .product, .solutions > h2, .solutions > p, .solutions > .eyebrow, .cta > div > *'));
-    const original = targets.map(target => ({ opacity: target.style.opacity, translate: target.style.translate }));
+    const original = targets.map(target => ({ opacity: target.style.opacity, translate: target.style.translate, scale: target.style.scale }));
     let positions: number[] = [];
     let frame = 0;
     let needsMeasure = true;
@@ -23,7 +23,9 @@ export function useSectionReveal() {
         const progress = reduced.matches || target.contains(document.activeElement) || end <= start
           ? 1 : Math.max(0, Math.min(1, (scrollY - start) / (end - start)));
         target.style.opacity = String(progress);
-        target.style.translate = `0 ${(1 - progress) * 36}px`;
+        const rise = 1 - Math.pow(1 - progress, 2);
+        target.style.translate = `0 ${(1 - rise) * 100}px`;
+        target.style.scale = String(.94 + .06 * rise);
       });
     }
     function schedule() { if (!frame) frame = requestAnimationFrame(update); }
@@ -48,6 +50,7 @@ export function useSectionReveal() {
       targets.forEach((target, index) => {
         target.style.opacity = original[index].opacity;
         target.style.translate = original[index].translate;
+        target.style.scale = original[index].scale;
       });
     };
   }, []);

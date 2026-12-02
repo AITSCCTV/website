@@ -7,7 +7,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://aitscctv.github.io/website/"),
   robots: { index: false, follow: false },
-  icons: { icon: "/website/images/aits-logo.webp?v=2" },
+  icons: { icon: "/website/images/aits-logo-transparent.png?v=3" },
   twitter: { card: "summary_large_image" },
   openGraph: {
     type: "website",

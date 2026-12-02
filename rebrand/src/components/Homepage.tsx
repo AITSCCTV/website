@@ -153,7 +153,7 @@ export default function Homepage() {
       <header className="site-header" ref={header}>
         <a className="brand" href="#home" aria-label={t.home}>
           <img
-            src="/website/images/aits-logo.webp?v=2"
+            src="/website/images/aits-logo-transparent.png?v=3"
             width="1646"
             height="956"
             alt="AITS — CCTV One Stop Service"
@@ -183,7 +183,7 @@ export default function Homepage() {
           {[2, 3, 4].map((i) => (
             <div key={i}>{navItem(i)}</div>
           ))}
-          <button className="btn contact-button" onClick={consult}>
+          <button className="btn contact-button" data-magnetic onClick={consult}>
             {t.contact}
             <Arrow />
           </button>
@@ -220,7 +220,7 @@ export default function Homepage() {
                 {t.hero.explore}
                 <Arrow />
               </a>
-              <button className="btn btn-outline" onClick={consult}>
+              <button className="btn btn-outline" data-magnetic onClick={consult}>
                 {t.hero.consult}
               </button>
             </div>
@@ -322,7 +322,7 @@ export default function Homepage() {
           <div>
             <h2>{t.cta.title}</h2>
             <p>{t.cta.description}</p>
-            <button className="btn" onClick={consult}>
+            <button className="btn" data-magnetic onClick={consult}>
               {t.hero.consult}
               <Arrow />
             </button>
@@ -333,7 +333,7 @@ export default function Homepage() {
         <div className="footer-top">
           <a className="brand" href="#home" aria-label={t.home}>
             <img
-              src="/website/images/aits-logo.webp?v=2"
+              src="/website/images/aits-logo-transparent.png?v=3"
               loading="lazy"
               alt="AITS — CCTV One Stop Service"
               width="1646"
@@ -348,6 +348,11 @@ export default function Homepage() {
           </nav>
           <div className="socials">
             {[
+              {
+                name: "LINE",
+                icon: "line",
+                url: "https://lin.ee/MbzD6Wr",
+              },
               {
                 name: "YouTube",
                 icon: "youtube",
@@ -422,7 +427,7 @@ export default function Homepage() {
                     alt=""
                   />
                   <p>{t.solutions.descriptions[panel.index]}</p>
-                  <button className="btn" onClick={consult}>
+                  <button className="btn" data-magnetic onClick={consult}>
                     {t.dialog.more}
                     <Arrow />
                   </button>
@@ -436,7 +441,7 @@ export default function Homepage() {
                     alt=""
                   />
                   <p>{t.projects.descriptions[panel.index]}</p>
-                  <button className="btn" onClick={consult}>
+                  <button className="btn" data-magnetic onClick={consult}>
                     {t.hero.consult}
                     <Arrow />
                   </button>
@@ -477,7 +482,7 @@ export default function Homepage() {
                       : t.dialog.resourcesTitle}
                   </h2>
                   <p>{t.dialog[panel.kind]}</p>
-                  <button className="btn" onClick={consult}>
+                  <button className="btn" data-magnetic onClick={consult}>
                     {t.hero.consult}
                     <Arrow />
                   </button>
