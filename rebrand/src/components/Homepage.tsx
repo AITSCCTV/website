@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { en } from "@/locales/en";
 import { th } from "@/locales/th";
 import { Arrow, Chevron } from "./Icons";
+import ScrollProgress from "./ScrollProgress";
 import FeaturePanel from "./FeaturePanel";
 import HeaderDropdown from "./HeaderDropdown";
 import { useSectionReveal } from "./useSectionReveal";
@@ -191,6 +192,7 @@ export default function Homepage() {
             <button lang="en" aria-pressed={lang==='en'} onClick={()=>switchLanguage('en')}><span>EN — English</span></button>
           </HeaderDropdown>
         </nav>
+        <ScrollProgress />
       </header>
       <main id="main">
         <section className="hero" id="home" data-enter>
