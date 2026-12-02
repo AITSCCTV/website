@@ -5,6 +5,7 @@ import { th } from "@/locales/th";
 import { Arrow, Chevron } from "./Icons";
 import FeaturePanel from "./FeaturePanel";
 import HeaderDropdown from "./HeaderDropdown";
+import { useSectionReveal } from "./useSectionReveal";
 import { useSectionScroll } from "./useSectionScroll";
 type Panel =
   | { kind: "solution" | "project"; index: number }
@@ -28,6 +29,7 @@ export default function Homepage() {
   const [selectedSolution,setSelectedSolution]=useState<number|null>(null);
   const [selectedIndustry,setSelectedIndustry]=useState<number|null>(null);
   useSectionScroll(menu || panel !== null);
+  useSectionReveal();
   const [saved, setSaved] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
   const header = useRef<HTMLElement>(null);
@@ -115,13 +117,13 @@ export default function Homepage() {
     if (i === 0)
       return (
         <a href="#solutions" onClick={() => setMenu(false)}>
-          {t.nav[i]}
+          <span className={footer ? undefined : "nav-label"}>{t.nav[i]}</span>
         </a>
       );
     if (i === 2)
       return (
         <a href="#projects" onClick={() => setMenu(false)}>
-          {t.nav[i]}
+          <span className={footer ? undefined : "nav-label"}>{t.nav[i]}</span>
         </a>
       );
     return (
@@ -132,7 +134,7 @@ export default function Homepage() {
           })
         }
       >
-        {t.nav[i]}
+        <span className={footer ? undefined : "nav-label"}>{t.nav[i]}</span>
         {!footer && i === 1 && <Chevron />}
       </button>
     );

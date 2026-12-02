@@ -1279,3 +1279,10 @@ main > section { scroll-snap-align: start; scroll-margin-top: 0; }
   html { scroll-behavior: auto; scroll-snap-type: none; }
   .nav-group > button .nav-label::after, .dropdown button > span::after { transition: none; }
 }
+
+/* Shared animated underline for every main navigation label. */
+.navigation > div > a:hover, .navigation > div > button:hover { text-decoration: none; }
+.navigation .nav-label { position: relative; }
+.navigation .nav-label::after { content: ''; position: absolute; height: 3px; background: var(--brand); left: 0; right: 0; bottom: -6px; transform: scaleX(0); transform-origin: left; transition: transform 160ms var(--ease); }
+.navigation a:hover .nav-label::after, .navigation a:focus-visible .nav-label::after, .navigation button:hover .nav-label::after, .navigation button:focus-visible .nav-label::after { transform: scaleX(1); }
+@media (prefers-reduced-motion: reduce) { .navigation .nav-label::after { transition: none; } }

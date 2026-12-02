@@ -13,8 +13,8 @@ export function useSectionScroll(blocked: boolean) {
       const began = performance.now();
       // Own the animation so subsequent wheel events cannot interrupt native smooth scrolling.
       function frame(now: number) {
-        const progress = Math.min(1, (now - began) / 600);
-        const eased = 1 - Math.pow(1 - progress, 3);
+        const progress = Math.min(1, (now - began) / 720);
+        const eased = (1 - Math.cos(Math.PI * progress)) / 2;
         window.scrollTo({ top: start + (target - start) * eased, behavior: 'instant' });
         if (progress < 1) animation = requestAnimationFrame(frame);
         else animation = 0;
@@ -76,7 +76,7 @@ export function useSectionScroll(blocked: boolean) {
       accumulated += Math.max(-120, Math.min(120, pixels));
       if (Math.abs(accumulated) < 300) return;
       accumulated = 0;
-      lockedUntil = now + 850;
+      lockedUntil = now + 780;
       moveTo(target);
     }
     window.addEventListener('wheel', wheel, { passive: false });
