@@ -13,13 +13,13 @@ export function useSectionReveal() {
       frame = 0;
       if (needsMeasure) {
         targets.forEach(target => { target.style.translate = 'none'; });
-        positions = targets.map(target => target.getBoundingClientRect().top + scrollY);
+        positions = targets.map(target => target.closest<HTMLElement>('section')?.offsetTop ?? 0);
         needsMeasure = false;
       }
       const maxScroll = Math.max(0, document.documentElement.scrollHeight - innerHeight);
       targets.forEach((target, index) => {
-        const end = Math.min(maxScroll, Math.max(0, positions[index] - innerHeight * .55));
-        const start = Math.max(0, end - innerHeight * .4);
+        const end = Math.min(maxScroll, Math.max(0, positions[index]));
+        const start = Math.max(0, end - innerHeight * .8);
         const progress = reduced.matches || target.contains(document.activeElement) || end <= start
           ? 1 : Math.max(0, Math.min(1, (scrollY - start) / (end - start)));
         target.style.opacity = String(progress);

@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { en } from "@/locales/en";
 import { th } from "@/locales/th";
 import { Arrow, Chevron } from "./Icons";
+import PageEffects from "./PageEffects";
 import ScrollProgress from "./ScrollProgress";
 import FeaturePanel from "./FeaturePanel";
 import HeaderDropdown from "./HeaderDropdown";
@@ -142,6 +143,7 @@ export default function Homepage() {
   }
   return (
     <>
+      <PageEffects lang={lang} />
       <title>{t.metaTitle}</title>
       <meta name="description" content={t.metaDescription} />
       <meta property="og:title" content={t.metaTitle} />
