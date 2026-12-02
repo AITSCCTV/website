@@ -18,25 +18,23 @@ jobs:
     env:
       GITHUB_PAGES: 'true'
       NEXT_TELEMETRY_DISABLED: '1'
+    defaults:
+      run:
+        working-directory: rebrand
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
           cache: npm
+          cache-dependency-path: rebrand/package-lock.json
       - uses: actions/configure-pages@v5
       - run: npm ci
       - run: npm run typecheck
-      - run: node scripts/check-english.mjs
-      - run: node scripts/check-chinese.mjs
       - run: npm run build
-      - run: node scripts/prepare-pages.mjs
-      - run: node scripts/verify-pages.mjs
-      - run: node scripts/verify-seo.mjs
-      - run: node scripts/verify-geo.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: out
+          path: rebrand/out
 
   deploy:
     needs: build

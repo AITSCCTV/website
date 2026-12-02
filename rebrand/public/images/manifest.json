@@ -1,0 +1,198 @@
+{
+  "native4k": false,
+  "approval": "User selected regenerate and upscale to 4K",
+  "assets": [
+    {
+      "file": "hero.webp",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "exportSize": [
+        3840,
+        2160
+      ],
+      "method": "Regenerated, Lanczos upscale, mild sharpening"
+    },
+    {
+      "file": "hero-mobile.webp",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "exportSize": [
+        2160,
+        3840
+      ],
+      "method": "Portrait crop and upscale from regenerated source"
+    },
+    {
+      "file": "security.webp",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "exportSize": [
+        3840,
+        2160
+      ],
+      "method": "Regenerated, Lanczos upscale, mild sharpening"
+    },
+    {
+      "file": "networking.webp",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "exportSize": [
+        3840,
+        2160
+      ],
+      "method": "Regenerated, Lanczos upscale, mild sharpening"
+    },
+    {
+      "file": "automation.webp",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "exportSize": [
+        3840,
+        2160
+      ],
+      "method": "Regenerated, Lanczos upscale, mild sharpening"
+    },
+    {
+      "file": "residence.webp",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "exportSize": [
+        3840,
+        2160
+      ],
+      "method": "Regenerated, Lanczos upscale, mild sharpening"
+    },
+    {
+      "file": "office.webp",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "exportSize": [
+        3840,
+        2160
+      ],
+      "method": "Regenerated, Lanczos upscale, mild sharpening"
+    },
+    {
+      "file": "industrial.webp",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "exportSize": [
+        3840,
+        2160
+      ],
+      "method": "Regenerated, Lanczos upscale, mild sharpening"
+    },
+    {
+      "file": "landscape.webp",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "exportSize": [
+        3840,
+        2160
+      ],
+      "method": "Regenerated, Lanczos upscale, mild sharpening"
+    },
+    {
+      "file": "landscape-mobile.webp",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "exportSize": [
+        2160,
+        3840
+      ],
+      "method": "Portrait crop and upscale from regenerated source"
+    },
+    {
+      "file": "cctv.webp",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "exportSize": [
+        3840,
+        2160
+      ],
+      "method": "Regenerated, Lanczos upscale, mild sharpening"
+    },
+    {
+      "file": "wifi.webp",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "exportSize": [
+        3840,
+        2160
+      ],
+      "method": "Regenerated, Lanczos upscale, mild sharpening"
+    },
+    {
+      "file": "access.webp",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "exportSize": [
+        3840,
+        2160
+      ],
+      "method": "Regenerated, Lanczos upscale, mild sharpening"
+    },
+    {
+      "file": "home.webp",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "exportSize": [
+        3840,
+        2160
+      ],
+      "method": "Regenerated, Lanczos upscale, mild sharpening"
+    },
+    {
+      "file": "solar.webp",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "exportSize": [
+        3840,
+        2160
+      ],
+      "method": "Regenerated, Lanczos upscale, mild sharpening"
+    },
+    {
+      "file": "aits-logo.webp",
+      "sourceSize": [
+        1646,
+        956
+      ],
+      "exportSize": [
+        3840,
+        2230
+      ],
+      "method": "Supplied official artwork, proportionally upscaled; identity preserved"
+    }
+  ]
+}
