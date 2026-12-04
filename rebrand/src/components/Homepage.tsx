@@ -5,7 +5,7 @@ import { th } from "@/locales/th";
 import { Arrow, Chevron } from "./Icons";
 import PageEffects from "./PageEffects";
 import ScrollProgress from "./ScrollProgress";
-import FeaturePanel from "./FeaturePanel";
+import ReferenceContent from "./ReferenceContent";
 import HeaderDropdown from "./HeaderDropdown";
 import { useSectionReveal } from "./useSectionReveal";
 type Panel =
@@ -28,7 +28,6 @@ export default function Homepage() {
   const [dropdown, setDropdown] = useState<string | null>(null);
   const [panel, setPanel] = useState<Panel | null>(null);
   const [selectedSolution,setSelectedSolution]=useState<number|null>(null);
-  const [selectedIndustry,setSelectedIndustry]=useState<number|null>(null);
   useSectionReveal();
   const [saved, setSaved] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -177,12 +176,9 @@ export default function Homepage() {
           <HeaderDropdown id="solution-menu" label={t.nav[0]} open={dropdown==='solutions'} onOpen={()=>setDropdown('solutions')} onClose={()=>setDropdown(value=>value==='solutions'?null:value)}>
             {t.solutions.names.map((name,i)=><button key={name} aria-current={selectedSolution===i?'true':undefined} onClick={()=>{setSelectedSolution(i);open({kind:'solution',index:i})}}><span>{name}</span></button>)}
           </HeaderDropdown>
-          <HeaderDropdown id="industry-menu" label={t.nav[1]} open={dropdown==='industries'} onOpen={()=>setDropdown('industries')} onClose={()=>setDropdown(value=>value==='industries'?null:value)}>
-            {t.projects.names.map((name,i)=><button key={name} aria-current={selectedIndustry===i?'true':undefined} onClick={()=>{setSelectedIndustry(i);open({kind:'project',index:i})}}><span>{name}</span></button>)}
-          </HeaderDropdown>
-          {[2, 3, 4].map((i) => (
-            <div key={i}>{navItem(i)}</div>
-          ))}
+          <div>{navItem(2)}</div>
+          <div><button onClick={consult}><span className="nav-label">{lang==='th'?'บริการ':'Service'}</span></button></div>
+          <div>{navItem(3)}</div>
           <button className="btn contact-button" data-magnetic onClick={consult}>
             {t.contact}
             <Arrow />
@@ -194,141 +190,8 @@ export default function Homepage() {
         </nav>
         <ScrollProgress />
       </header>
-      <main id="main">
-        <section className="hero" id="home" data-enter>
-          <picture>
-            <source
-              media="(max-width: 600px)"
-              srcSet="/website/images/hero-mobile.webp?v=2"
-            />{" "}
-            <img
-              className="hero__bg"
-              src="/website/images/hero.webp?v=2"
-              width="3840"
-              height="2160"
-              alt=""
-              fetchPriority="high"
-            />
-          </picture>
-          <div className="hero-shade" />
-          <div className="hero-content">
-            <h1>{t.hero.title}</h1>
-            <div className="red-rule" />
-            <p>{t.hero.description}</p>
-            <div className="hero-actions">
-              <a className="btn" href="#solutions">
-                {t.hero.explore}
-                <Arrow />
-              </a>
-              <button className="btn btn-outline" data-magnetic onClick={consult}>
-                {t.hero.consult}
-              </button>
-            </div>
-          </div>
-        </section>
-        {t.features.map((f, i) => (
-          <FeaturePanel
-            key={f.id}
-            feature={f}
-            onExplore={() => open({ kind: "solution", index: i === 2 ? 3 : i })}
-          />
-        ))}
-        <section className="solutions" id="solutions">
-          <div className="eyebrow centered">
-            <i />
-            {t.solutions.eyebrow}
-            <i />
-          </div>
-          <h2>{t.solutions.title}</h2>
-          <p>{t.solutions.description}</p>
-          <div className="product-grid">
-            {productImages.map((image, i) => (
-              <button
-                className="product"
-                key={image}
-                onClick={() => open({ kind: "solution", index: i })}
-              >
-                <span className="product-picture">
-                  <img
-                    src={`/website/images/${image}.webp?v=2`}
-                    alt=""
-                    width="3840"
-                    height="2160"
-                    loading="lazy"
-                  />
-                </span>
-                <span>{t.solutions.names[i]}</span>
-              </button>
-            ))}
-          </div>
-        </section>
-        <section className="projects" id="projects">
-          <div className="project-intro">
-            <div className="eyebrow">
-              {t.projects.eyebrow}
-              <i />
-            </div>
-            <h2>{t.projects.title}</h2>
-            <p>{t.projects.description}</p>
-            <button
-              className="text-link"
-              onClick={() => open({ kind: "applications" })}
-            >
-              {t.projects.action}
-              <Arrow />
-            </button>
-          </div>
-          <div className="project-grid">
-            {projectImages.map((image, i) => (
-              <button
-                className="project-card card"
-                key={image}
-                onClick={() => open({ kind: "project", index: i })}
-              >
-                <span className="project-picture">
-                  <img
-                    src={`/website/images/${image}.webp?v=2`}
-                    alt=""
-                    width="3840"
-                    height="2160"
-                    loading="lazy"
-                  />
-                </span>
-                <span className="project-label">
-                  <span>
-                    <strong>{t.projects.names[i]}</strong>
-                    <small>{t.projects.types[i]}</small>
-                  </span>
-                  <Arrow />
-                </span>
-              </button>
-            ))}
-          </div>
-        </section>
-        <section className="cta" id="contact">
-          <picture>
-            <source
-              media="(max-width: 600px)"
-              srcSet="/website/images/landscape-mobile.webp?v=2"
-            />{" "}
-            <img
-              src="/website/images/landscape.webp?v=2"
-              alt=""
-              width="3840"
-              height="2160"
-              loading="lazy"
-            />
-          </picture>
-          <div>
-            <h2>{t.cta.title}</h2>
-            <p>{t.cta.description}</p>
-            <button className="btn" data-magnetic onClick={consult}>
-              {t.hero.consult}
-              <Arrow />
-            </button>
-          </div>
-        </section>
-      </main>
+      <ReferenceContent lang={lang} t={t} consult={consult} solution={index=>open({kind:'solution',index})} project={index=>open({kind:'project',index})}/>
+
       <footer className="footer">
         <div className="footer-top">
           <a className="brand" href="#home" aria-label={t.home}>

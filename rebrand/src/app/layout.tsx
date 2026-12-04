@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
+import "@fontsource/poppins/latin-300.css";
+import "@fontsource/kanit/thai-300.css";
 import "@fontsource/poppins/latin-400.css";
 import "@fontsource/poppins/latin-500.css";
 import "@fontsource/kanit/thai-400.css";
 import "@fontsource/kanit/thai-500.css";
 import "./globals.css";
+import "./reference-v2.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://aitscctv.github.io/website/"),
   robots: { index: false, follow: false },
@@ -12,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     alternateLocale: ["en_US"],
-    images: [{ url: "/website/images/hero.webp?v=2", width: 3840, height: 2160 }],
+    images: [{ url: "/website/images/hero-v2.webp", width: 3840, height: 2160 }],
   },
   other: {
     "page-type": "service",

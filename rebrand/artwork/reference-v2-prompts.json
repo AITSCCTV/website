@@ -1,0 +1,30 @@
+[
+  {
+    "name": "hero-v2",
+    "prompt": "Reference input: supplied full website mockup; use only the specified photographic scene, not the webpage. Recreate ONLY the top hero architectural photograph of the reference, without any typography, logo, navigation, icons or buttons. Landscape 16:9. Infinity pool foreground, distant city and mountain horizon left under pink dusk sky, dark blue-gray sky above. The exact dominant architectural shape: a dramatic dark roof diagonal descending from upper right toward middle center, contemporary glass-walled luxury residence filling right half, glowing warm interior, thin red LED along underside of roof. A crisp white bullet CCTV camera mounted high on the far-right dark vertical pillar, looking diagonally down-left. Keep left 50% calm empty sky for headline. Realistic photographic textures, muted cinematic color, match reference framing as closely as possible. Highest available detailed image; requested 3840x2160. Standalone full-bleed asset.",
+    "source": "originals/hero-v2.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "exportSize": [
+      3840,
+      2160
+    ],
+    "processing": "Approved Lanczos upscale with mild sharpening; not native 4K"
+  },
+  {
+    "name": "security-v2",
+    "prompt": "Reference input: supplied full website mockup; use only the specified photographic scene, not the webpage. Recreate ONLY the middle wide architectural photograph underneath the four solution icons in the reference, no typography or graphics. Landscape 16:9. Infinity pool lower half, broad calm pink dusk sky left, dark mountains at horizon, modern glass living room and roof extending diagonally out of upper right toward center. Warm cream sofa and hanging circular light visible inside. Tiny tropical tree at right, pool reflections, sophisticated blue-gray twilight, exactly the same visual architectural language as reference. Left half clear quiet sky for headline. No cameras, logos, watermarks or text. Highest available detailed image; requested 3840x2160. Standalone full-bleed asset.",
+    "source": "originals/security-v2.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "exportSize": [
+      3840,
+      2160
+    ],
+    "processing": "Approved Lanczos upscale with mild sharpening; not native 4K"
+  }
+]

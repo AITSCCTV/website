@@ -28,7 +28,7 @@ export default function PageEffects({ lang }: { lang: 'th' | 'en' }) {
         button.style.setProperty('--magnet-x', `${Math.max(-10, Math.min(10, dx * .12)) * strength}px`);
         button.style.setProperty('--magnet-y', `${Math.max(-8, Math.min(8, dy * .18)) * strength}px`);
       });
-      const dark = target?.closest('.feature, .solutions, .projects, .footer');
+      const dark = target?.closest('.v2-solutions, .v2-why, .v2-contact, .footer');
       const photo = target?.closest('.feature-image, .project-picture, .product-picture');
       if (glow.current) {
         glow.current.style.transform = `translate3d(${x - 180}px,${y - 180}px,0)`;

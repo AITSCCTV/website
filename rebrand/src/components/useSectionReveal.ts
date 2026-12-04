@@ -4,7 +4,7 @@ import { useEffect } from "react";
 export function useSectionReveal() {
   useEffect(() => {
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-    const targets = Array.from(document.querySelectorAll<HTMLElement>('.feature-image, .feature-copy > *, .project-intro > *, .project-card, .product, .solutions > h2, .solutions > p, .solutions > .eyebrow, .cta > div > *'));
+    const targets = Array.from(document.querySelectorAll<HTMLElement>('[data-reveal]'));
     const original = targets.map(target => ({ opacity: target.style.opacity, translate: target.style.translate, scale: target.style.scale }));
     let positions: number[] = [];
     let frame = 0;
