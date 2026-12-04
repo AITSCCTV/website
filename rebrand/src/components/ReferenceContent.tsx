@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, type CSSProperties } from 'react';
 import type { Dictionary } from '@/locales/en';
 import { Arrow } from './Icons';
 
@@ -18,6 +18,12 @@ function LineIcon({kind}:{kind:string}) {
 
 export default function ReferenceContent({lang,t,consult,solution,project}:{lang:'th'|'en';t:Dictionary;consult:()=>void;solution:(index:number)=>void;project:(index:number)=>void}) {
   const [slide,setSlide]=useState(1);
+  const [previous,setPrevious]=useState<number|null>(null);
+  function changeSlide(next:number) {
+    if (next===slide || previous!==null) return;
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) setPrevious(slide);
+    setSlide(next);
+  }
   const images=['residence','office','industrial'];
   const thai=lang==='th';
   const copy=thai ? {
@@ -53,11 +59,11 @@ export default function ReferenceContent({lang,t,consult,solution,project}:{lang
       <div className="v2-benefits" data-reveal>{['diamond','tools','headset','shield'].map((icon,index)=><div key={icon}><LineIcon kind={icon}/><span>{copy.benefits[index]}</span></div>)}</div>
     </section>
     <section id="projects" className="v2-projects" aria-roledescription="carousel" aria-label={copy.recent}>
-      <div className="v2-project-visual" data-reveal>{images.map((image,index)=><img key={image} className={index===slide?'is-active':''} src={`/website/images/${image}.webp?v=2`} alt={index===slide?t.projects.names[index]:''} aria-hidden={index!==slide} width="3840" height="2160" loading="lazy"/>)}</div>
+      <div className="v2-project-visual" data-reveal>{images.map((image,index)=><img key={image} className={index===slide?`is-active${previous!==null?' is-decoding':''}`:index===previous?'is-previous':''} onAnimationEnd={event=>{if(event.animationName==='project-decode')setPrevious(null)}} src={`/website/images/${image}.webp?v=2`} alt={index===slide?t.projects.names[index]:''} aria-hidden={index!==slide} width="3840" height="2160" loading="lazy"/>)}{previous!==null&&<div className="v2-code-rain" aria-hidden="true">{Array.from({length:36},(_,index)=><span key={index} style={{'--stream-shift':`${(index*17)%55}px`,'--stream-opacity':.35+(index%5)*.13} as CSSProperties}>{Array.from({length:18},(_,row)=>'01AITS:/>{}[]'[(index*7+row*3)%12]).join('\n')}</span>)}</div>}</div>
       <h2 className="v2-section-label" data-reveal>{copy.recent}</h2>
-      <div className="v2-carousel-controls"><button aria-label={copy.previous} onClick={()=>setSlide((slide+2)%3)}>←</button><button aria-label={copy.next} onClick={()=>setSlide((slide+1)%3)}>→</button></div>
+      <div className="v2-carousel-controls"><button aria-label={copy.previous} onClick={()=>changeSlide((slide+2)%3)}>←</button><button aria-label={copy.next} onClick={()=>changeSlide((slide+1)%3)}>→</button></div>
       <button className="v2-project-detail" onClick={()=>project(slide)}><span aria-live="polite">{t.projects.names[slide]}</span><Arrow/></button>
-      <div className="v2-carousel-dots">{images.map((image,index)=><button key={image} aria-label={t.projects.names[index]} aria-pressed={slide===index} onClick={()=>setSlide(index)}/>)}</div>
+      <div className="v2-carousel-dots">{images.map((image,index)=><button key={image} aria-label={t.projects.names[index]} aria-pressed={slide===index} onClick={()=>changeSlide(index)}/>)}</div>
     </section>
     <section id="contact" className="v2-contact">
       <div data-reveal><p className="v2-kicker">{copy.lead}</p><h2>{copy.cta}</h2><button className="btn" data-magnetic onClick={consult}>{t.contact}<Arrow/></button></div>
