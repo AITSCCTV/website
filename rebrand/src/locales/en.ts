@@ -1,7 +1,6 @@
 export const en = {
   metaTitle: "AITS | CCTV, Networks & Smart Home Solutions",
-  metaDescription:
-    "Security, connectivity and home automation for homes and businesses. Explore integrated technology solutions from AITS.",
+  metaDescription: "AII IT Solution Upgrade your home with complete IT solutions Tailored to your needs by our professional team For comfort and security in every part of your life",
   skip: "Skip to content",
   home: "AITS home",
   nav: ["Solutions", "Industries", "Projects", "About", "Resources"],
@@ -50,20 +49,8 @@ export const en = {
     title: "Integrated Technology Solutions",
     description:
       "A complete ecosystem of smart technologies, designed to work together.",
-    names: [
-      "CCTV & Security",
-      "WiFi & Networking",
-      "Access Control",
-      "Home Automation",
-      "Solar Energy",
-    ],
-    descriptions: [
-      "Plan camera coverage, monitoring and recording around the areas you need to protect.",
-      "Connect your devices with wired networks, routers and wireless access points suited to your space.",
-      "Manage entry to your building with an access control system suited to your team and daily routines.",
-      "Bring lighting, security and everyday home controls together around the way you live.",
-      "Discuss solar energy as part of your property’s wider technology plan and confirm the available scope with AITS.",
-    ],
+    names: ["CCTV services", "Network services", "Security systems", "Internet systems", "Telephone systems", "Access control", "Home automation", "Solar energy systems"],
+    descriptions: ["CCTV design, project supervision, system installation and equipment supply to protect your property.", "Fibre-optic and LAN cable installation for effective internet and internal network connections.", "Professional design and installation of effective security equipment.", "Internet system design, supervision and installation for a smooth online experience.", "Telephone cabling, cabinets and PBX installation for convenient, reliable communication.", "Door access using cards, fingerprints and face recognition, plus vehicle entrance and exit barriers.", "Convenient control of lighting, room temperature, doors and other devices around your home.", "Reduce electricity costs and greenhouse gas emissions using solar energy."],
   },
   projects: {
     eyebrow: "PROJECTS",
@@ -71,17 +58,9 @@ export const en = {
     description:
       "Explore technology applications for homes, businesses and industrial spaces.",
     action: "View Project Applications",
-    names: ["Private Residence", "Corporate Office", "Industrial Facility"],
-    types: [
-      "Smart Home & Security",
-      "Network & Access Control",
-      "CCTV & Site Security",
-    ],
-    descriptions: [
-      "Plan home monitoring, reliable WiFi and room controls around your daily life.",
-      "Connect teams and devices while managing access to shared workspaces.",
-      "Plan surveillance coverage and connectivity around the layout of your facility.",
-    ],
+    names: ["Smart Home","Smart Office","Smart Building","Smart Industrial"],
+    types: ["Smart Home","Smart Office","Smart Building","Smart Industrial"],
+    descriptions: ["Smart home design and installation for everyday convenience and security for your family, around the clock.", "Upgrade your office with access control, smart scanning devices and a reliable network.", "Solutions for condominiums, apartments, high-rise buildings, hotels and commercial properties.", "Smart factory security and monitoring, proactive anomaly detection and safety management."],
   },
   cta: {
     title: "Build a Smarter, Safer Space",
@@ -96,8 +75,7 @@ export const en = {
   },
   dialog: {
     aboutTitle: "About AITS",
-    about:
-      "AITS (All IT Solution) provides CCTV, security, networking, access control and smart home technology solutions for homes and businesses.",
+    about: "Complete service combining technology, safety and more than 20 years of professional system design and installation experience, with attention to our customers' requirements and responsibility for our work. The company cites Thailand's second-highest sales for the cpplusa brand.",
     resourcesTitle: "Plan your technology project",
     resources:
       "Start with your site layout, the areas you need to cover, the devices you use and your preferred installation schedule. These details help define a suitable system.",

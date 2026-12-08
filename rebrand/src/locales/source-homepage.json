@@ -1,0 +1,1173 @@
+{
+  "th": [
+    {
+      "index": 0,
+      "title": "All IT Solution บริการยกระดับบ้านของคุณด้วยโซลูชันไอทีครบวงจร",
+      "intro": [
+        "ให้ตรงตามความต้องการของคุณด้วยทีมงานมืออาชีพ",
+        "เพื่อความสะดวกสบายและปลอดภัยในทุกมิติ",
+        "- Let AITS Set Standard -"
+      ],
+      "cards": [],
+      "images": [],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 1,
+      "title": "",
+      "intro": [],
+      "cards": [],
+      "images": [
+        {
+          "src": "/website/images/source/bc574f893a673e30.webp",
+          "alt": "เพิ่มเพื่อน"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 2,
+      "title": "Smart Home",
+      "intro": [
+        "ออกแบบและติดตั้งระบบบ้านอัจฉริยะ เพิ่มความสะดวกสบาย พร้อมระบบความปลอดภัยดูแลคุณและครอบครัวตลอด 24 ชั่วโมง",
+        "ยกระดับสำนักงานด้วยระบบควบคุมการเข้า-ออก อุปกรณ์สแกนอัจฉริยะ และเครือข่ายที่เสถียรเพื่อประสิทธิภาพสูงสุด",
+        "ครอบคลุมอาคารทุกประเภท ทั้งคอนโด, อพาร์ตเมนต์, ตึกสูง, โรงแรม และตึกเชิงพาณิชย์",
+        "นวัตกรรมความปลอดภัยและระบบเฝ้าระวังสำหรับโรงงานอัจฉริยะ ตรวจจับความผิดปกติเชิงรุก ควบคุมมาตรฐานความปลอดภัยระดับมืออาชีพ"
+      ],
+      "cards": [],
+      "images": [
+        {
+          "src": "/website/images/source/d4ad2dda6a0d5164.webp",
+          "alt": "Smart home"
+        },
+        {
+          "src": "/website/images/source/c07f183bc209fe25.webp",
+          "alt": "Smart office"
+        },
+        {
+          "src": "/website/images/source/4bbbd5dae260377a.webp",
+          "alt": "Smart building"
+        },
+        {
+          "src": "/website/images/source/92e00c8c5370a60e.webp",
+          "alt": "Smart industrial"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 3,
+      "title": "บริการของเรา AITSCCTV",
+      "intro": [
+        "เรามีบริการครบวงจรเกี่ยวกับระบบความปลอดภัย สัญญาณโทรศัพท์และอินเทอร์เน็ต รวมถึงบริการด้าน Access control ระบบโฮมออโตเมชั่น ระบบ Solar cell และอื่น ๆ คุณสามารถเลือกใช้บริการเราได้ทันที!"
+      ],
+      "cards": [
+        {
+          "title": "บริการกล้องวงจรปิด",
+          "text": "รับออกแบบ คุมงาน วางระบบ ติดตั้ง และจำหน่ายกล้องวงจรปิด เพื่อรักษาความปลอดภัยในสถานที่ของคุณ",
+          "image": {
+            "src": "/website/images/source/634c9437a2bde25e.svg",
+            "alt": "Cctv camera"
+          },
+          "href": "https://aitscctv.com/cctv-camera-service/"
+        },
+        {
+          "title": "บริการระบบ Network",
+          "text": "บริการติดตั้งสาย Fiber optic และสาย LAN เพื่อให้คุณเชื่อมต่อกับโลกออนไลน์และภายในองค์กรได้อย่างมีประสิทธิภาพ",
+          "image": {
+            "src": "/website/images/source/ec2a682dc7fe0afc.svg",
+            "alt": "Cables cable"
+          },
+          "href": "https://aitscctv.com/network-service/"
+        },
+        {
+          "title": "บริการระบบรักษาความปลอดภัย",
+          "text": "ออกแบบติดตั้งอุปกรณ์ที่สร้างความปลอดภัยให้ชีวิต ด้วยมาตรฐานและมีประสิทธิภาพ",
+          "image": {
+            "src": "/website/images/source/82b43ef99d4441f1.svg",
+            "alt": "Creditcardsecuremajor"
+          },
+          "href": "https://aitscctv.com/security-system/"
+        },
+        {
+          "title": "บริการระบบอินเทอร์เน็ต",
+          "text": "รับออกแบบ คุมงาน วางระบบและติดตั้งอินเทอร์เน็ต เพื่อให้การท่องโลกออนไลน์ของคุณรวดเร็ว ไม่มีสะดุด",
+          "image": {
+            "src": "/website/images/source/f78c1b3045a4b1ee.svg",
+            "alt": "Internet network"
+          },
+          "href": "https://aitscctv.com/internet-system/"
+        },
+        {
+          "title": "บริการระบบโทรศัพท์",
+          "text": "รับออกแบบติดตั้งระบบโทรศัพท์ สายโทรศัพท์ ตู้โทรศัพท์ ตู้สาขา เพื่อให้การสื่อสารสะดวก รวดเร็ว ไม่มีติดขัด",
+          "image": {
+            "src": "/website/images/source/4f18d300d6ab23a4.svg",
+            "alt": "Telephone phone call"
+          },
+          "href": "https://aitscctv.com/telephone-system/"
+        },
+        {
+          "title": "บริการด้าน Access Control",
+          "text": "ควบคุมการเปิด-ปิด ประตู ผ่านระบบคีย์การ์ด สแกนลายนิ้วมือ สแกนใบหน้า ไม้กันทางเข้า-ออกรถยนต์",
+          "image": {
+            "src": "/website/images/source/83049647b8acbbfc.svg",
+            "alt": "Qr icon"
+          },
+          "href": "https://aitscctv.com/access-control-system/"
+        },
+        {
+          "title": "บริการระบบ Home Automation",
+          "text": "ควบคุมอุปกรณ์ภายในบ้านของคุณได้อย่างสะดวกและง่ายดาย เช่น การเปิดปิดไฟ ปรับอุณหภูมิห้อง เปิดปิดประตู",
+          "image": {
+            "src": "/website/images/source/96612364646800e8.svg",
+            "alt": "Home analytics"
+          },
+          "href": "https://aitscctv.com/home-automation/"
+        },
+        {
+          "title": "บริการระบบ Solar Cell",
+          "text": "ลดค่าใช้จ่ายในการใช้พลังงานไฟฟ้าและลดการปล่อยก๊าซเรือนกระจก โดยการใช้พลังงานแสงอาทิตย์",
+          "image": {
+            "src": "/website/images/source/fd880b59b97aace6.svg",
+            "alt": "Table cell select all"
+          },
+          "href": "https://aitscctv.com/solar-cell-system/"
+        }
+      ],
+      "images": [
+        {
+          "src": "/website/images/source/634c9437a2bde25e.svg",
+          "alt": "Cctv camera"
+        },
+        {
+          "src": "/website/images/source/ec2a682dc7fe0afc.svg",
+          "alt": "Cables cable"
+        },
+        {
+          "src": "/website/images/source/82b43ef99d4441f1.svg",
+          "alt": "Creditcardsecuremajor"
+        },
+        {
+          "src": "/website/images/source/f78c1b3045a4b1ee.svg",
+          "alt": "Internet network"
+        },
+        {
+          "src": "/website/images/source/4f18d300d6ab23a4.svg",
+          "alt": "Telephone phone call"
+        },
+        {
+          "src": "/website/images/source/83049647b8acbbfc.svg",
+          "alt": "Qr icon"
+        },
+        {
+          "src": "/website/images/source/96612364646800e8.svg",
+          "alt": "Home analytics"
+        },
+        {
+          "src": "/website/images/source/fd880b59b97aace6.svg",
+          "alt": "Table cell select all"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 4,
+      "title": "บริษัท เอ.ไอ.ที.เอส จำกัด",
+      "intro": [
+        "เราได้สร้างมาตรฐานการบริการที่ครบวงจร ปลอดภัยด้วยนวัตกรรมเทคโนโลยี และประสบการณ์ที่มากกว่า 20 ปี ในการออกแบบและติดตั้งระบบต่าง ๆ ด้วยความเป็นมืออาชีพ ให้ตรงตามวัตถุประสงค์ของลูกค้าอย่างใส่ใจด้วยความรับผิดชอบ ซึ่งการันตีด้วยยอดขายอันดับ 2 ของประเทศไทย (แบรนด์ cpplusa)"
+      ],
+      "cards": [],
+      "images": [
+        {
+          "src": "/website/images/source/edab0b984e15a254.webp",
+          "alt": "Img aits company"
+        },
+        {
+          "src": "/website/images/source/4334adeddb57e5e5.webp",
+          "alt": "Img aits company2"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 5,
+      "title": "ลูกค้าที่ไว้วางใจให้ AITSCCTV ดูแล",
+      "intro": [],
+      "cards": [],
+      "images": [
+        {
+          "src": "/website/images/source/d244a9d3cc957d23.webp",
+          "alt": "7 star logo white 1"
+        },
+        {
+          "src": "/website/images/source/aee810f17b70740f.webp",
+          "alt": "7 ptt logo white 1"
+        },
+        {
+          "src": "/website/images/source/5b3863e62f7ea8ba.webp",
+          "alt": "6 ptt logo white 1"
+        },
+        {
+          "src": "/website/images/source/901dce84673055f5.webp",
+          "alt": "5 ptt logo white 1"
+        },
+        {
+          "src": "/website/images/source/e4adfb78e1f1f410.webp",
+          "alt": "4 ptt logo white 1"
+        },
+        {
+          "src": "/website/images/source/9efca0d17e49bbb3.webp",
+          "alt": "3 bts logo white 1"
+        },
+        {
+          "src": "/website/images/source/172341dd5610f0d4.webp",
+          "alt": "2 btu logo white"
+        },
+        {
+          "src": "/website/images/source/96c7e5018e5b533f.webp",
+          "alt": "pL0l_lcH_400x400"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 6,
+      "title": "ผลงานของเรา AITSCCTV",
+      "intro": [
+        "ก่อนส่งงานติดตั้งกล้องวงจรปิดให้กับลูกค้าทุกครั้ง เราจะต้องตรวจงานและให้ช่างแก้ไขงานให้ตรงตามมาตรฐานของเราก่อน ตัวอย่างมาตรฐานที่จะต้องแก้ไขก่อนส่งงานติดตั้งกล้องวงจรปิด ได้แก่"
+      ],
+      "cards": [],
+      "images": [
+        {
+          "src": "/website/images/source/f01479d0af4ee620.webp",
+          "alt": ""
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 7,
+      "title": "ทำไมถึงควรใช้บริการกับเรา AITSCCTV",
+      "intro": [],
+      "cards": [
+        {
+          "title": "1) ทีมงานมากประสบการณ์",
+          "text": "ทีมงานมีความรู้ ความเชี่ยวชาญในขั้นตอนต่างๆ",
+          "image": null,
+          "href": ""
+        },
+        {
+          "title": "2) มีสินค้าให้เลือก หลากหลาย",
+          "text": "เรามีสินค้าหลายยี่ห้อให้ลูกค้าเลือกได้ตามความต้องการ",
+          "image": null,
+          "href": ""
+        },
+        {
+          "title": "3) ตรวจสอบการทำงานของระบบได้",
+          "text": "อุปกรณ์บางรุ่นมีระบบคลาวด์ เพื่อให้ตรวจสอบการทำงานของระบบได้",
+          "image": null,
+          "href": ""
+        },
+        {
+          "title": "4) อุปกรณ์มีคุณภาพ",
+          "text": "เราคัดสรรแต่อุปกรณ์ที่มีคุณภาพสูง และได้มาตรฐาน",
+          "image": null,
+          "href": ""
+        },
+        {
+          "title": "5) ช่างที่เชื่อถือได้ จากทั่วประเทศ",
+          "text": "มีช่างที่ลงทะเบียนกับบริษัทอยู่ทั่วประเทศ",
+          "image": null,
+          "href": ""
+        },
+        {
+          "title": "6) บริการหลังการขายประทับใจ",
+          "text": "เราให้บริการหลังการขายแบบมืออาชีพ ติดต่อได้ตลอดเวลา",
+          "image": null,
+          "href": ""
+        },
+        {
+          "title": "7) ประเมินราคาได้",
+          "text": "ลูกค้าสามารถให้ทีมงานของเราเข้าไปประเมินราคาก่อนใช้บริการจริงได้",
+          "image": null,
+          "href": ""
+        },
+        {
+          "title": "8) แนะนำจุดติดตั้ง ของระบบได้",
+          "text": "เรามีทีมงานแนะนำจุดติดตั้งเบื้องต้น จากแบบแปลนของลูกค้าได้",
+          "image": null,
+          "href": ""
+        }
+      ],
+      "images": [
+        {
+          "src": "/website/images/source/c2ddadae0d0bb944.webp",
+          "alt": "Why aits img"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 8,
+      "title": "เหตุผลที่คุณควรติดตั้งกล้องวงจรปิด",
+      "intro": [
+        "เหตุผลที่คุณควรติดตั้งกล้องวงจรปิดไว้ทั้งภายในและภายนอกบ้านหรืออาคารมีมากมายหลายข้อ ซึ่งช่วยให้คุณตัดสินใจติดตั้งกล้องวงจรปิดได้อย่างมั่นใจมากยิ่งขึ้น"
+      ],
+      "cards": [
+        {
+          "title": "ป้องกันเหตุร้าย",
+          "text": "กล้องวงจรปิดบางรุ่น เมื่อมีสิ่งเคลื่อนไหว และส่งสัญญาณเตือนมาที่มือถือ ทำให้เราป้องกันเหตุร้ายที่ไม่คาดฝันได้",
+          "image": {
+            "src": "/website/images/source/cf7f49aff985ff70.webp",
+            "alt": "Img reasons"
+          },
+          "href": ""
+        },
+        {
+          "title": "ใช้เป็นหลักฐานได้",
+          "text": "ทั้งภาพและเสียงที่ถูกบันทึกโดยกล้องวงจรปิด สามารถใช้เป็นหลักฐานเพื่อดำเนินคดีตามกฎหมายได้",
+          "image": {
+            "src": "/website/images/source/191462831af76636.webp",
+            "alt": "Img reasons"
+          },
+          "href": ""
+        },
+        {
+          "title": "ประหยัดค่าใช้จ่าย",
+          "text": "เพราะไม่ต้องจ้างยามรักษาการณ์คอยดูแลและสอดส่องความปลอดภัยนั่นเอง",
+          "image": {
+            "src": "/website/images/source/05e142e4292bcb81.webp",
+            "alt": "Img reasons"
+          },
+          "href": ""
+        },
+        {
+          "title": "ตรวจสอบได้ทุกเวลา",
+          "text": "เราสามารถคอยเช็กดูความเรียบร้อยของบ้าน หรือพฤติกรรมที่ต้องสงสัยของคนนอกที่มาอยู่ในบ้านเราได้ เช่น แม่บ้าน ช่างสวน ช่างไฟ คนดูแลผู้ป่วย",
+          "image": {
+            "src": "/website/images/source/2a1caa865aee96a6.webp",
+            "alt": "Img reasons"
+          },
+          "href": ""
+        },
+        {
+          "title": "เพื่อความปลอดภัย",
+          "text": "ให้ความรู้สึกมั่นคง ปลอดภัย และอุ่นใจ เมื่อเราไม่อยู่บ้าน และอาจมีเด็ก คนป่วย ผู้สูงอายุ หรือสัตว์เลี้ยงอยู่ภายในบ้าน ซึ่งเราสามารถกดดูผ่านมือถือได้ตลอดเวลา",
+          "image": {
+            "src": "/website/images/source/9632cd36c9e49284.webp",
+            "alt": "Img reasons"
+          },
+          "href": ""
+        }
+      ],
+      "images": [
+        {
+          "src": "/website/images/source/cf7f49aff985ff70.webp",
+          "alt": "Img reasons"
+        },
+        {
+          "src": "/website/images/source/191462831af76636.webp",
+          "alt": "Img reasons"
+        },
+        {
+          "src": "/website/images/source/05e142e4292bcb81.webp",
+          "alt": "Img reasons"
+        },
+        {
+          "src": "/website/images/source/2a1caa865aee96a6.webp",
+          "alt": "Img reasons"
+        },
+        {
+          "src": "/website/images/source/9632cd36c9e49284.webp",
+          "alt": "Img reasons"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 9,
+      "title": "รวมสินค้าและโปรโมชั่นที่แนะนำจาก AITSCCTV",
+      "intro": [
+        "เรามีสินค้าดัง! โปรโมชั่นดี! มาแนะนำให้คุณ ลูกค้าคนพิเศษของเรา รับรองว่าได้ทั้งอุปกรณ์ที่มีคุณภาพ ราคาที่คุ้มค่า และบริการที่น่าประทับใจจากเราอย่างแน่นอน"
+      ],
+      "cards": [],
+      "images": [
+        {
+          "src": "/website/images/source/9b9788cf8c77fd89.webp",
+          "alt": "2024 Promotion"
+        },
+        {
+          "src": "/website/images/source/91d024f81e5e3564.webp",
+          "alt": "20250119 VIGI Promotion Easy"
+        },
+        {
+          "src": "/website/images/source/419587bca1c9f05f.webp",
+          "alt": "20250119 Tiandy Promotion"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 10,
+      "title": "รีวิวจากลูกค้าของเรา",
+      "intro": [
+        "การันตีความพึงพอใจที่ลูกค้ามีให้กับ AITSCCTV ตลอดมา ด้วยรีวิวสินค้าและบริการจากเรา",
+        "ติดตั้ง Smart Device สำหรับห้องเรียน ยกระดับการเรียนการสอนให้ทันสมัย โดย AITS",
+        "รีวิวผลงาน: เช่ากล้องวงจรปิดสำหรับงานอีเวนต์และนิทรรศการ พร้อมออกแบบระบบตามโจทย์ลูกค้า",
+        "Smart Home ที่แท้จริง…ไม่ใช่บ้านที่มีรีโมตเยอะขึ้น"
+      ],
+      "cards": [],
+      "images": [
+        {
+          "src": "/website/images/source/1371a1122ef9ad2e.webp",
+          "alt": "0"
+        },
+        {
+          "src": "/website/images/source/6009f6dd777a63d2.webp",
+          "alt": "Rent cctv"
+        },
+        {
+          "src": "/website/images/source/248c4dfead438d71.webp",
+          "alt": "5 smart home ที่แท้จริง…ไม่ใช่บ้านที่มีรีโมตเยอะขึ้น copy"
+        }
+      ],
+      "faq": [],
+      "reviews": [
+        {
+          "title": "ติดตั้ง Smart Device สำหรับห้องเรียน ยกระดับการเรียนการสอนให้ทันสมัย โดย AITS",
+          "href": "https://aitscctv.com/smart-device/",
+          "image": {
+            "src": "/website/images/source/1371a1122ef9ad2e.webp",
+            "alt": "0"
+          }
+        },
+        {
+          "title": "รีวิวผลงาน: เช่ากล้องวงจรปิดสำหรับงานอีเวนต์และนิทรรศการ พร้อมออกแบบระบบตามโจทย์ลูกค้า",
+          "href": "https://aitscctv.com/%e0%b9%80%e0%b8%8a%e0%b9%88%e0%b8%b2%e0%b8%81%e0%b8%a5%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b8%a7%e0%b8%87%e0%b8%88%e0%b8%a3%e0%b8%9b%e0%b8%b4%e0%b8%94-2/",
+          "image": {
+            "src": "/website/images/source/6009f6dd777a63d2.webp",
+            "alt": "Rent cctv"
+          }
+        },
+        {
+          "title": "Smart Home ที่แท้จริง…ไม่ใช่บ้านที่มีรีโมตเยอะขึ้น",
+          "href": "https://aitscctv.com/smart-home-9/",
+          "image": {
+            "src": "/website/images/source/248c4dfead438d71.webp",
+            "alt": "5 smart home ที่แท้จริง…ไม่ใช่บ้านที่มีรีโมตเยอะขึ้น copy"
+          }
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "title": "การรับประกันสินค้าของ AITSCCTV",
+      "intro": [],
+      "cards": [
+        {
+          "title": "รับประกันบริการ 1 ปี",
+          "text": "บริษัทรับประกันงานบริการ 1 ปีเต็ม นับจากวันที่ส่งมอบงานให้ลูกค้า",
+          "image": {
+            "src": "/website/images/source/bcbf25b10f518296.svg",
+            "alt": "Warranty term"
+          },
+          "href": ""
+        },
+        {
+          "title": "รับประกันอุปกรณ์ 2 ปี",
+          "text": "บริษัทรับประกันอุปกรณ์เครื่องบันทึก, ตัวกล้อง 2 ปีเต็ม นับจากวันที่ส่งมอบงานให้ลูกค้า",
+          "image": {
+            "src": "/website/images/source/d90125d20434cb12.svg",
+            "alt": "Secure"
+          },
+          "href": ""
+        },
+        {
+          "title": "ให้บริการอย่างต่อเนื่อง",
+          "text": "บริษัทมี MA รายปีสำหรับลูกค้าที่ต้องการการดูแลบริการในปีที่ถัด ๆ ไปอย่างต่อเนื่อง",
+          "image": {
+            "src": "/website/images/source/08e9603398abbd01.svg",
+            "alt": "Users relation"
+          },
+          "href": ""
+        },
+        {
+          "title": "ติดต่อส่วนกลางได้ทันที",
+          "text": "บริษัทมีช่องทางติดต่อส่วนกลางได้สะดวก ผ่านทาง line official",
+          "image": {
+            "src": "/website/images/source/4f18d300d6ab23a4.svg",
+            "alt": "Telephone phone call"
+          },
+          "href": ""
+        }
+      ],
+      "images": [
+        {
+          "src": "/website/images/source/bcbf25b10f518296.svg",
+          "alt": "Warranty term"
+        },
+        {
+          "src": "/website/images/source/d90125d20434cb12.svg",
+          "alt": "Secure"
+        },
+        {
+          "src": "/website/images/source/08e9603398abbd01.svg",
+          "alt": "Users relation"
+        },
+        {
+          "src": "/website/images/source/4f18d300d6ab23a4.svg",
+          "alt": "Telephone phone call"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 12,
+      "title": "คำถามที่พบบ่อย",
+      "intro": [],
+      "cards": [],
+      "images": [],
+      "faq": [
+        {
+          "q": "Smart Home คืออะไร? ใช้ทำอะไรได้บ้าง?",
+          "a": "Smart Home หรือบ้านอัจฉริยะ คือระบบที่ควบคุมไฟฟ้า, แสงสว่าง, กล้องวงจรปิด, เครื่องใช้ไฟฟ้า และระบบรักษาความปลอดภัยผ่านมือถือหรืออุปกรณ์อัตโนมัติ ช่วยเพิ่มความสะดวกและความปลอดภัยให้บ้านของคุณ"
+        },
+        {
+          "q": "อยากติดตั้งกล้องวงจรปิดดูผ่านมือถือ ต้องเริ่มยังไง?",
+          "a": "เริ่มจากเลือกตำแหน่งที่ต้องการดูแล เช่น หน้าบ้าน, โรงรถ หรือในบ้าน จากนั้นทีม AITS จะเข้าตรวจสอบพื้นที่ และติดตั้งกล้อง IP ที่สามารถดูผ่านมือถือได้ พร้อมตั้งค่าระบบแจ้งเตือนอัตโนมัติ"
+        },
+        {
+          "q": "ระบบ Smart Home เริ่มต้นติดตั้งราคาเท่าไหร่?",
+          "a": "ระบบ Smart Home เริ่มต้นเพียงไม่กี่พันบาท ขึ้นอยู่กับอุปกรณ์และจำนวนจุดที่ต้องการ เช่น Smart Plug, Smart Door Lock, หรือกล้อง IP คุณสามารถเริ่มจากจุดเล็ก ๆ และขยายได้ในอนาคต"
+        },
+        {
+          "q": "กล้องวงจรปิดของ AITS สำรองไฟหรือดูย้อนหลังได้ไหม?",
+          "a": "กล้อง IP จาก AITS รองรับการดูภาพย้อนหลังผ่าน Cloud ได้ 7–30 วัน และสามารถใช้งานกับ UPS เพื่อสำรองไฟเมื่อเกิดไฟดับ"
+        },
+        {
+          "q": "Smart Home ของ AITS รองรับ Google Home หรือ Alexa ไหม?",
+          "a": "ได้ครับ ระบบของ AITS รองรับการเชื่อมต่อกับ Google Home, Alexa และ Apple HomeKit ทำให้คุณสามารถสั่งงานด้วยเสียงหรือควบคุมผ่านระบบผู้ช่วยอัจฉริยะได้ทันที"
+        },
+        {
+          "q": "กล้องวงจรปิด ยี่ห้อไหนดี",
+          "a": "ยี่ห้อกล้องวงจรปิดที่ AITSCCTV แนะนำ ได้แก่ UNV, DAHUA, HIK เป็นยี่ห้อที่เราคัดสรรมาแล้วว่ามีคุณภาพได้มาตรฐาน– UNV หรือ Uniview เป็นผู้นำกล้องวงจรปิดระบบ IP ในประเทศจีน มีความทนทานต่อทุกแวดล้อมที่ไม่เอื้ออำนวย– DAHUA ผู้จำหน่ายกล้องวงจรปิดอันดับ 1 ของประเทศไทย มีดีไซน์ที่สวยงามล้ำสมัยและมาตรฐานการผลิตที่ดี– HIK หรือ Hikvision ยี่ห้อกล้องวงจรปิดที่ได้รับความนิยมเป็นอันดับ 1 ของโลก คุณภาพได้มาตรฐานระดับสากล"
+        },
+        {
+          "q": "ติดตั้งกล้องวงจรปิด ใช้งบเท่าไหร่",
+          "a": "โดยปกติส่วนใหญ่จะนิยมติดตั้งกล้องวงจรปิด 4 ตัวขึ้นไป ราคาเริ่มต้นจะอยู่ที่ประมาณ 14,900-19,900 บาท แต่ หากอยากติดตั้งกล้องวงจรปิดให้ครอบคลุมครบทุกจุดของบ้านหรืออาคาร มักจะนิยมติดตั้งกล้องวงจรปิด 16 ตัว โดยราคาจะอยู่ที่ประมาณ 52,900-74,900 บาท"
+        },
+        {
+          "q": "กล้องวงจรปิด มีข้อดีและข้อเสียอย่างไร",
+          "a": "ข้อดีของกล้องวงจรปิด– ช่วยป้องกันอาชญากรรมได้– ใช้เป็นหลักฐานทางกฎหมายได้– ตรวจสอบความเรียบร้อยภายในบ้านได้ข้อเสียของกล้องวงจรปิด– ลดความเป็นส่วนตัวลง– มีค่าใช้จ่ายเพิ่มขึ้น– เวลาบันทึกภาพอาจติดหน้าของผู้ที่ไม่เกี่ยวข้อง"
+        },
+        {
+          "q": "ถ้าไฟดับ กล้องวงจรปิดทํางานไหม",
+          "a": "หากไฟดับกล้องวงจรปิดจะไม่ทำงาน ดังนั้นจึงต้องมีเครื่องสำรองไฟเพื่อใช้คู่กับกล้องวงจรปิด ในกรณีที่ไฟดับ ไฟตก หรือไฟกระชาก ซึ่งสามารถช่วยยืดอายุการใช้งานของกล้องวงจรปิดและอุปกรณ์ไปในตัวอีกด้วย"
+        },
+        {
+          "q": "ติดกล้องวงจรปิดผิดกฎหมาย PDPA หรือไม่",
+          "a": "– การติดตั้งกล้องวงจรปิดเพื่อประโยชน์ส่วนตัวและเพื่อกิจกรรมครอบครัว ไม่ผิดกฎหมาย เพราะได้รับการยกเว้น– การใช้กล้องวงจรปิดเพื่อประโยชน์ของหน่วยงาน ร้านค้า บริษัท หรือองค์กร จะต้องติดประกาศเพื่อแจ้งให้บุคคลที่เข้ามาในสถานที่นั้น ๆ ทราบ ถึงจะถือว่าถูกกฎหมาย"
+        }
+      ],
+      "reviews": []
+    }
+  ],
+  "en": [
+    {
+      "index": 0,
+      "title": "All IT Solution Upgrade your home with complete IT solutions",
+      "intro": [
+        "Tailored to your needs by our professional team",
+        "For comfort and security in every part of your life",
+        "- Let AITS Set Standard -"
+      ],
+      "cards": [],
+      "images": [],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 1,
+      "title": "",
+      "intro": [],
+      "cards": [],
+      "images": [
+        {
+          "src": "/website/images/source/bc574f893a673e30.webp",
+          "alt": "Add friend"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 2,
+      "title": "Smart Home",
+      "intro": [
+        "Smart home design and installation for everyday convenience and security for your family, around the clock.",
+        "Upgrade your office with access control, smart scanning devices and a reliable network.",
+        "Solutions for condominiums, apartments, high-rise buildings, hotels and commercial properties.",
+        "Smart factory security and monitoring, proactive anomaly detection and safety management."
+      ],
+      "cards": [],
+      "images": [
+        {
+          "src": "/website/images/source/d4ad2dda6a0d5164.webp",
+          "alt": "Smart home"
+        },
+        {
+          "src": "/website/images/source/c07f183bc209fe25.webp",
+          "alt": "Smart office"
+        },
+        {
+          "src": "/website/images/source/4bbbd5dae260377a.webp",
+          "alt": "Smart building"
+        },
+        {
+          "src": "/website/images/source/92e00c8c5370a60e.webp",
+          "alt": "Smart industrial"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 3,
+      "title": "Our services at AITSCCTV",
+      "intro": [
+        "Complete solutions for security, telephone and internet systems, access control, home automation, solar energy and more."
+      ],
+      "cards": [
+        {
+          "title": "CCTV services",
+          "text": "CCTV design, project supervision, system installation and equipment supply to protect your property.",
+          "image": {
+            "src": "/website/images/source/634c9437a2bde25e.svg",
+            "alt": "Cctv camera"
+          },
+          "href": "https://aitscctv.com/en/cctv-camera-service/"
+        },
+        {
+          "title": "Network services",
+          "text": "Fibre-optic and LAN cable installation for effective internet and internal network connections.",
+          "image": {
+            "src": "/website/images/source/ec2a682dc7fe0afc.svg",
+            "alt": "Cables cable"
+          },
+          "href": "https://aitscctv.com/en/network-service/"
+        },
+        {
+          "title": "Security systems",
+          "text": "Professional design and installation of effective security equipment.",
+          "image": {
+            "src": "/website/images/source/82b43ef99d4441f1.svg",
+            "alt": "Creditcardsecuremajor"
+          },
+          "href": "https://aitscctv.com/en/security-system/"
+        },
+        {
+          "title": "Internet systems",
+          "text": "Internet system design, supervision and installation for a smooth online experience.",
+          "image": {
+            "src": "/website/images/source/f78c1b3045a4b1ee.svg",
+            "alt": "Internet network"
+          },
+          "href": "https://aitscctv.com/en/internet-system/"
+        },
+        {
+          "title": "Telephone systems",
+          "text": "Telephone cabling, cabinets and PBX installation for convenient, reliable communication.",
+          "image": {
+            "src": "/website/images/source/4f18d300d6ab23a4.svg",
+            "alt": "Telephone phone call"
+          },
+          "href": "https://aitscctv.com/en/telephone-system/"
+        },
+        {
+          "title": "Access control",
+          "text": "Door access using cards, fingerprints and face recognition, plus vehicle entrance and exit barriers.",
+          "image": {
+            "src": "/website/images/source/83049647b8acbbfc.svg",
+            "alt": "Qr icon"
+          },
+          "href": "https://aitscctv.com/en/access-control-system/"
+        },
+        {
+          "title": "Home automation",
+          "text": "Convenient control of lighting, room temperature, doors and other devices around your home.",
+          "image": {
+            "src": "/website/images/source/96612364646800e8.svg",
+            "alt": "Home analytics"
+          },
+          "href": "https://aitscctv.com/en/home-automation/"
+        },
+        {
+          "title": "Solar energy systems",
+          "text": "Reduce electricity costs and greenhouse gas emissions using solar energy.",
+          "image": {
+            "src": "/website/images/source/fd880b59b97aace6.svg",
+            "alt": "Table cell select all"
+          },
+          "href": "https://aitscctv.com/en/solar-cell-system/"
+        }
+      ],
+      "images": [
+        {
+          "src": "/website/images/source/634c9437a2bde25e.svg",
+          "alt": "Cctv camera"
+        },
+        {
+          "src": "/website/images/source/ec2a682dc7fe0afc.svg",
+          "alt": "Cables cable"
+        },
+        {
+          "src": "/website/images/source/82b43ef99d4441f1.svg",
+          "alt": "Creditcardsecuremajor"
+        },
+        {
+          "src": "/website/images/source/f78c1b3045a4b1ee.svg",
+          "alt": "Internet network"
+        },
+        {
+          "src": "/website/images/source/4f18d300d6ab23a4.svg",
+          "alt": "Telephone phone call"
+        },
+        {
+          "src": "/website/images/source/83049647b8acbbfc.svg",
+          "alt": "Qr icon"
+        },
+        {
+          "src": "/website/images/source/96612364646800e8.svg",
+          "alt": "Home analytics"
+        },
+        {
+          "src": "/website/images/source/fd880b59b97aace6.svg",
+          "alt": "Table cell select all"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 4,
+      "title": "A.I.T.S. Co., Ltd.",
+      "intro": [
+        "Complete service combining technology, safety and more than 20 years of professional system design and installation experience, with attention to our customers' requirements and responsibility for our work. The company cites Thailand's second-highest sales for the cpplusa brand."
+      ],
+      "cards": [],
+      "images": [
+        {
+          "src": "/website/images/source/edab0b984e15a254.webp",
+          "alt": "Img aits company"
+        },
+        {
+          "src": "/website/images/source/4334adeddb57e5e5.webp",
+          "alt": "Img aits company2"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 5,
+      "title": "Clients who trust AITSCCTV",
+      "intro": [],
+      "cards": [],
+      "images": [
+        {
+          "src": "/website/images/source/d244a9d3cc957d23.webp",
+          "alt": "7 star logo white 1"
+        },
+        {
+          "src": "/website/images/source/aee810f17b70740f.webp",
+          "alt": "7 ptt logo white 1"
+        },
+        {
+          "src": "/website/images/source/5b3863e62f7ea8ba.webp",
+          "alt": "6 ptt logo white 1"
+        },
+        {
+          "src": "/website/images/source/901dce84673055f5.webp",
+          "alt": "5 ptt logo white 1"
+        },
+        {
+          "src": "/website/images/source/e4adfb78e1f1f410.webp",
+          "alt": "4 ptt logo white 1"
+        },
+        {
+          "src": "/website/images/source/9efca0d17e49bbb3.webp",
+          "alt": "3 bts logo white 1"
+        },
+        {
+          "src": "/website/images/source/172341dd5610f0d4.webp",
+          "alt": "2 btu logo white"
+        },
+        {
+          "src": "/website/images/source/96c7e5018e5b533f.webp",
+          "alt": "pL0l_lcH_400x400"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 6,
+      "title": "Our work at AITSCCTV",
+      "intro": [
+        "Before handing over a CCTV installation, we inspect the work and ask our technicians to correct anything that does not meet our standards. Examples include:"
+      ],
+      "cards": [],
+      "images": [
+        {
+          "src": "/website/images/source/f01479d0af4ee620.webp",
+          "alt": ""
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 7,
+      "title": "Why choose AITSCCTV?",
+      "intro": [],
+      "cards": [
+        {
+          "title": "1) An experienced team",
+          "text": "Knowledge and expertise at every stage of the work.",
+          "image": null,
+          "href": ""
+        },
+        {
+          "title": "2) A wide choice of products",
+          "text": "Choose from several brands to suit your needs.",
+          "image": null,
+          "href": ""
+        },
+        {
+          "title": "3) Check system operation",
+          "text": "Selected devices offer cloud features for checking system operation.",
+          "image": null,
+          "href": ""
+        },
+        {
+          "title": "4) Quality equipment",
+          "text": "We select high-quality equipment that meets our standards.",
+          "image": null,
+          "href": ""
+        },
+        {
+          "title": "5) Trusted technicians nationwide",
+          "text": "Technicians registered with the company across Thailand.",
+          "image": null,
+          "href": ""
+        },
+        {
+          "title": "6) Professional after-sales service",
+          "text": "Our team remains available for professional support.",
+          "image": null,
+          "href": ""
+        },
+        {
+          "title": "7) Estimate before installation",
+          "text": "Ask our team to assess the cost before you commit to the service.",
+          "image": null,
+          "href": ""
+        },
+        {
+          "title": "8) Installation planning",
+          "text": "Our team can suggest initial device positions using your floor plan.",
+          "image": null,
+          "href": ""
+        }
+      ],
+      "images": [
+        {
+          "src": "/website/images/source/c2ddadae0d0bb944.webp",
+          "alt": "Why aits img"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 8,
+      "title": "Reasons to install CCTV",
+      "intro": [
+        "CCTV inside and outside a home or building offers several benefits to consider when planning an installation."
+      ],
+      "cards": [
+        {
+          "title": "Help prevent incidents",
+          "text": "Selected cameras detect movement and send phone alerts, helping you respond to unexpected incidents.",
+          "image": {
+            "src": "/website/images/source/cf7f49aff985ff70.webp",
+            "alt": "Img reasons"
+          },
+          "href": ""
+        },
+        {
+          "title": "Recorded evidence",
+          "text": "Recorded footage and audio can help document incidents.",
+          "image": {
+            "src": "/website/images/source/191462831af76636.webp",
+            "alt": "Img reasons"
+          },
+          "href": ""
+        },
+        {
+          "title": "Manage security costs",
+          "text": "CCTV can reduce some of the costs of monitoring a property.",
+          "image": {
+            "src": "/website/images/source/05e142e4292bcb81.webp",
+            "alt": "Img reasons"
+          },
+          "href": ""
+        },
+        {
+          "title": "Check at any time",
+          "text": "Check your home and review activity remotely, including visits by household staff and service providers.",
+          "image": {
+            "src": "/website/images/source/2a1caa865aee96a6.webp",
+            "alt": "Img reasons"
+          },
+          "href": ""
+        },
+        {
+          "title": "Peace of mind",
+          "text": "Check your home from your phone when children, older adults, patients or pets are at home.",
+          "image": {
+            "src": "/website/images/source/9632cd36c9e49284.webp",
+            "alt": "Img reasons"
+          },
+          "href": ""
+        }
+      ],
+      "images": [
+        {
+          "src": "/website/images/source/cf7f49aff985ff70.webp",
+          "alt": "Img reasons"
+        },
+        {
+          "src": "/website/images/source/191462831af76636.webp",
+          "alt": "Img reasons"
+        },
+        {
+          "src": "/website/images/source/05e142e4292bcb81.webp",
+          "alt": "Img reasons"
+        },
+        {
+          "src": "/website/images/source/2a1caa865aee96a6.webp",
+          "alt": "Img reasons"
+        },
+        {
+          "src": "/website/images/source/9632cd36c9e49284.webp",
+          "alt": "Img reasons"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 9,
+      "title": "Recommended products and promotions from AITSCCTV",
+      "intro": [
+        "Explore selected products and promotions, with quality equipment, value and professional service for our customers."
+      ],
+      "cards": [],
+      "images": [
+        {
+          "src": "/website/images/source/9b9788cf8c77fd89.webp",
+          "alt": "2024 Promotion"
+        },
+        {
+          "src": "/website/images/source/91d024f81e5e3564.webp",
+          "alt": "20250119 VIGI Promotion Easy"
+        },
+        {
+          "src": "/website/images/source/419587bca1c9f05f.webp",
+          "alt": "20250119 Tiandy Promotion"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 10,
+      "title": "Customer reviews",
+      "intro": [
+        "Customer experiences with AITSCCTV products and services.",
+        "Smart classroom devices: modernising teaching and learning with AITS",
+        "Project review: CCTV rental for events and exhibitions, designed around customer requirements",
+        "A real smart home means more than collecting remote controls"
+      ],
+      "cards": [],
+      "images": [
+        {
+          "src": "/website/images/source/1371a1122ef9ad2e.webp",
+          "alt": "0"
+        },
+        {
+          "src": "/website/images/source/6009f6dd777a63d2.webp",
+          "alt": "Rent cctv"
+        },
+        {
+          "src": "/website/images/source/248c4dfead438d71.webp",
+          "alt": "A real smart home means more than having extra remote controls"
+        }
+      ],
+      "faq": [],
+      "reviews": [
+        {
+          "title": "Smart classroom devices: modernising teaching and learning with AITS",
+          "href": "https://aitscctv.com/en/articles/19747-smart-classroom-devices-modernising-teaching-and-learning-with-aits/",
+          "image": {
+            "src": "/website/images/source/1371a1122ef9ad2e.webp",
+            "alt": "0"
+          }
+        },
+        {
+          "title": "Project review: CCTV rental for events and exhibitions, designed around customer requirements",
+          "href": "https://aitscctv.com/en/articles/19738-project-review-cctv-rental-for-events-and-exhibitions-designed-around-cu/",
+          "image": {
+            "src": "/website/images/source/6009f6dd777a63d2.webp",
+            "alt": "Rent cctv"
+          }
+        },
+        {
+          "title": "A real smart home means more than collecting remote controls",
+          "href": "https://aitscctv.com/en/articles/19683-a-real-smart-home-means-more-than-collecting-remote-controls/",
+          "image": {
+            "src": "/website/images/source/248c4dfead438d71.webp",
+            "alt": "A real smart home means more than having extra remote controls"
+          }
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "title": "AITSCCTV warranties",
+      "intro": [],
+      "cards": [
+        {
+          "title": "1-year service warranty",
+          "text": "A full one-year service warranty from the date of handover.",
+          "image": {
+            "src": "/website/images/source/bcbf25b10f518296.svg",
+            "alt": "Warranty term"
+          },
+          "href": ""
+        },
+        {
+          "title": "2-year equipment warranty",
+          "text": "A full two-year warranty for recorders and cameras from the date of handover.",
+          "image": {
+            "src": "/website/images/source/d90125d20434cb12.svg",
+            "alt": "Secure"
+          },
+          "href": ""
+        },
+        {
+          "title": "Ongoing maintenance",
+          "text": "Annual maintenance agreements are available for customers who need continued service.",
+          "image": {
+            "src": "/website/images/source/08e9603398abbd01.svg",
+            "alt": "Users relation"
+          },
+          "href": ""
+        },
+        {
+          "title": "Contact our central team",
+          "text": "Reach our central team through our official LINE account.",
+          "image": {
+            "src": "/website/images/source/4f18d300d6ab23a4.svg",
+            "alt": "Telephone phone call"
+          },
+          "href": ""
+        }
+      ],
+      "images": [
+        {
+          "src": "/website/images/source/bcbf25b10f518296.svg",
+          "alt": "Warranty term"
+        },
+        {
+          "src": "/website/images/source/d90125d20434cb12.svg",
+          "alt": "Secure"
+        },
+        {
+          "src": "/website/images/source/08e9603398abbd01.svg",
+          "alt": "Users relation"
+        },
+        {
+          "src": "/website/images/source/4f18d300d6ab23a4.svg",
+          "alt": "Telephone phone call"
+        }
+      ],
+      "faq": [],
+      "reviews": []
+    },
+    {
+      "index": 12,
+      "title": "Frequently asked questions",
+      "intro": [],
+      "cards": [],
+      "images": [],
+      "faq": [
+        {
+          "q": "What is a smart home, and what can it do?",
+          "a": "A smart home controls lighting, CCTV, appliances and security through a phone or automated devices, adding convenience and security."
+        },
+        {
+          "q": "How do I get CCTV that I can view on my phone?",
+          "a": "Choose the areas you want to monitor, such as your entrance, garage or rooms. The AITS team assesses the site, installs suitable IP cameras and configures phone viewing and alerts."
+        },
+        {
+          "q": "How much does a smart home system cost to get started?",
+          "a": "Cost depends on equipment and the number of control points. You can start with a smart plug, smart lock or IP camera and expand later. Contact our team for a current quotation."
+        },
+        {
+          "q": "Can AITS CCTV use backup power and replay recordings?",
+          "a": "Replay and cloud retention depend on the camera and service selected. Compatible equipment can use a UPS for backup power. Confirm your requirements with our team."
+        },
+        {
+          "q": "Does AITS smart home support Google Home or Alexa?",
+          "a": "Compatible AITS systems can connect to Google Home, Alexa and Apple HomeKit for voice commands and smart assistant control. Check compatibility for the devices you select."
+        },
+        {
+          "q": "Which CCTV brands should I choose?",
+          "a": "AITSCCTV offers selected brands including UNV, Dahua and Hikvision. Our team can recommend equipment for your site and requirements."
+        },
+        {
+          "q": "What budget do I need for CCTV installation?",
+          "a": "The total depends on camera count, equipment, wiring and site conditions. Ask our team for a current site assessment and quotation."
+        },
+        {
+          "q": "What are the advantages and disadvantages of CCTV?",
+          "a": "CCTV helps monitor a property and record incidents. It also introduces equipment costs and privacy considerations, especially where recordings capture other people."
+        },
+        {
+          "q": "Will CCTV work during a power outage?",
+          "a": "CCTV needs power. A compatible UPS can supply temporary backup during an outage and help protect equipment from power disturbances."
+        },
+        {
+          "q": "What privacy considerations apply to CCTV?",
+          "a": "Privacy requirements depend on how and where CCTV is used. Discuss camera placement, notices, access and recording retention with your team and seek appropriate guidance for your situation."
+        }
+      ],
+      "reviews": []
+    }
+  ],
+  "hero": "/website/images/source/c4dd160eae2e50c8.webp"
+}

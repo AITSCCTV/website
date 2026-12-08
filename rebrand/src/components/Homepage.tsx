@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { en } from "@/locales/en";
 import { th } from "@/locales/th";
+import source from "@/locales/source-homepage.json";
 import { Arrow, Chevron } from "./Icons";
 import PageEffects from "./PageEffects";
 import ScrollProgress from "./ScrollProgress";
@@ -286,7 +287,7 @@ export default function Homepage() {
                   <h2>{t.solutions.names[panel.index]}</h2>
                   <img
                     className="dialog-product"
-                    src={`/website/images/${productImages[panel.index]}.webp?v=2`}
+                    src={source[lang][3].cards[panel.index].image?.src}
                     alt=""
                   />
                   <p>{t.solutions.descriptions[panel.index]}</p>
@@ -300,7 +301,7 @@ export default function Homepage() {
                   <h2>{t.projects.names[panel.index]}</h2>
                   <img
                     className="dialog-project"
-                    src={`/website/images/${projectImages[panel.index]}.webp?v=2`}
+                    src={source[lang][2].images[panel.index].src}
                     alt=""
                   />
                   <p>{t.projects.descriptions[panel.index]}</p>
