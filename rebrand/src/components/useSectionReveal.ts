@@ -12,20 +12,20 @@ export function useSectionReveal() {
     function update() {
       frame = 0;
       if (needsMeasure) {
-        targets.forEach(target => { target.style.translate = 'none'; });
-        positions = targets.map(target => target.closest<HTMLElement>('section')?.offsetTop ?? 0);
+        targets.forEach(target => { target.style.translate = 'none'; target.style.scale = 'none'; });
+        positions = targets.map(target => target.getBoundingClientRect().top + scrollY);
         needsMeasure = false;
       }
       const maxScroll = Math.max(0, document.documentElement.scrollHeight - innerHeight);
       targets.forEach((target, index) => {
-        const end = Math.min(maxScroll, Math.max(0, positions[index]));
+        const end = Math.min(maxScroll, Math.max(0, positions[index] - innerHeight * .32));
         const start = Math.max(0, end - innerHeight * .8);
         const progress = reduced.matches || target.contains(document.activeElement) || end <= start
           ? 1 : Math.max(0, Math.min(1, (scrollY - start) / (end - start)));
         target.style.opacity = String(progress);
         const rise = 1 - Math.pow(1 - progress, 2);
-        target.style.translate = `0 ${(1 - rise) * 100}px`;
-        target.style.scale = String(.94 + .06 * rise);
+        target.style.translate = `0 ${(1 - rise) * 48}px`;
+        target.style.scale = String(.985 + .015 * rise);
       });
     }
     function schedule() { if (!frame) frame = requestAnimationFrame(update); }

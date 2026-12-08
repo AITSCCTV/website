@@ -34,12 +34,12 @@ export default function ReferenceContent({lang,t,consult,solution,project}:{lang
     quote:'ขอใบเสนอราคา',video:'ชมวิดีโอ',solutions:'โซลูชันของเรา',security:'ความปลอดภัย\nเพื่อชีวิตยุคใหม่',safe:'ปลอดภัย  /  อัจฉริยะ  /  เชื่อมต่อ',why:'ทำไมต้อง AITS',benefits:['ออกแบบอย่างมืออาชีพ','ติดตั้งอย่างมีคุณภาพ','ดูแลและให้คำปรึกษา','มั่นคงในระยะยาว'],recent:'โครงการของเรา',lead:'สร้างพื้นที่ที่ปลอดภัยและชาญฉลาดไปด้วยกัน',cta:'โซลูชันที่ใช่ เริ่มได้วันนี้',next:'โครงการถัดไป',previous:'โครงการก่อนหน้า',down:'ดูโซลูชันของเรา',tag:'สมาร์ทโฮม  /  ความปลอดภัย  /  เครือข่าย  /  AI'
   } : {quote:'Get a Quote',video:'Watch Video',solutions:'OUR SOLUTIONS',security:'Security\nfor Modern Living',safe:'SAFE  /  SMART  /  CONNECTED',why:'WHY AITS',benefits:['Professional Design','Quality Installation','Reliable Support','Long-Term Stability'],recent:'RECENT PROJECTS',lead:"LET’S BUILD A SAFER, SMARTER SPACE",cta:'GET YOUR SOLUTION TODAY',next:'Next project',previous:'Previous project',down:'Explore our solutions',tag:'SMART HOME  /  SECURITY  /  NETWORK  /  AI'};
   return <main id="main" className="reference-v2">
-    <section id="home" className="v2-hero">
+    <section id="home" className="v2-hero" data-enter>
       <img className="v2-background" src={source.hero} width="3840" height="2160" alt="" fetchPriority="high"/>
       <div className="v2-hero-copy">
         <p className="v2-kicker">AITS CCTV</p>
-        <h1>{content[0].title}</h1>
-        <p className="source-hero-description">{content[0].intro.slice(0,2).join(" ")}</p>
+        <h1>{thai?'กล้องวงจรปิดและบ้านอัจฉริยะ':'CCTV & Smart Home'}</h1>
+        <p className="source-hero-description">{thai?'ออกแบบ ติดตั้ง และดูแลระบบ ด้วยประสบการณ์กว่า 20 ปี':'Design, installation and support. Over 20 years of experience.'}</p>
         <div className="v2-hero-actions">
           <button className="btn" data-magnetic onClick={consult}>{thai?'ประเมินหน้างานฟรี':'Free site assessment'}<Arrow/></button>
           <a className="v2-video" href="https://www.youtube.com/@aitscctv9107" target="_blank" rel="noreferrer"><span className="v2-play" aria-hidden="true">▷</span>{copy.video}</a>
@@ -54,10 +54,9 @@ export default function ReferenceContent({lang,t,consult,solution,project}:{lang
       <button className="v2-project-detail" onClick={consult}><span aria-live="polite">{names[slide]}</span><Arrow/></button>
       <div className="v2-carousel-dots">{images.map((image,index)=><button key={image.src} aria-label={names[index]} aria-pressed={slide===index} onClick={()=>changeSlide(index)}/>)}</div>
     </section>
-    <div className="source-application-copy source-card-grid">{names.map((name,index)=><div key={name} data-reveal><h2>{name}</h2><p>{content[2].intro[index]}</p></div>)}</div>
     <SourceHomepage lang={lang} consult={consult}/>
     <section id="contact" className="v2-contact">
-      <div data-reveal><p className="v2-kicker">{copy.lead}</p><h2>{copy.cta}</h2><button className="btn" data-magnetic onClick={consult}>{t.contact}<Arrow/></button></div>
+      <div data-reveal><p className="v2-kicker">{thai?'เริ่มต้นกับ AITS':'Plan your installation'}</p><h2>{thai?'ปรึกษาโครงการของคุณ':'Talk to AITS'}</h2><button className="btn" data-magnetic onClick={consult}>{t.contact}<Arrow/></button></div>
       <div className="v2-contact-trail" aria-hidden="true"/>
     </section>
   </main>;
