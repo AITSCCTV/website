@@ -13,7 +13,7 @@ export function useSectionReveal() {
       frame = 0;
       if (needsMeasure) {
         targets.forEach(target => { target.style.translate = 'none'; target.style.scale = 'none'; });
-        positions = targets.map(target => target.getBoundingClientRect().top + scrollY);
+        positions = targets.map(target => (target.dataset.revealAnchor === 'section' ? target.closest('section') ?? target : target).getBoundingClientRect().top + scrollY);
         needsMeasure = false;
       }
       const maxScroll = Math.max(0, document.documentElement.scrollHeight - innerHeight);

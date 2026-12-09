@@ -248,3 +248,68 @@ html[lang='th'] .v2-section-label { letter-spacing: .25em; font-size: clamp(16px
 .source-offers { max-width: 900px; margin: auto; }
 .source-offers img { display: block; width: 100%; height: auto; max-width: 760px; margin: 0 auto 32px; }
 .footer { padding-inline: var(--page-gutter); }
+
+/* Full-screen image chapters and a quiet, continuously moving client ribbon. */
+.v2-hero,.v2-projects,.image-chapter { height: 100svh; min-height: 640px; }
+.v2-projects { overflow: clip; }
+.v2-project-detail { left: 50%; transform: translateX(-50%); bottom: 90px; min-height: 48px; padding: 10px 32px; font-size: 16px; white-space: nowrap; border-radius: 4px; background: var(--brand); }
+.v2-project-detail:hover { text-decoration: none; background: #e31b23dd; }
+.carousel-autoplay { position: absolute; z-index: 4; bottom: 20px; right: var(--page-gutter); width: 44px; height: 44px; font-size: 20px; color: var(--white); }
+.image-chapter { position: relative; overflow: clip; isolation: isolate; background: var(--background); }
+.chapter-background { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.image-chapter::after { content: ''; position: absolute; z-index: 0; inset: 0; pointer-events: none; background: linear-gradient(180deg,#0b0d1080,transparent 40%,transparent 60%,#0b0d10a6); }
+.chapter-heading { position: absolute; z-index: 1; top: clamp(110px,14svh,160px); left: var(--page-gutter); right: var(--page-gutter); text-align: center; }
+.chapter-heading h2 { font-size: clamp(32px,4vw,56px); font-weight: 400; line-height: 1.2; letter-spacing: -.025em; margin: 0; text-shadow: 0 2px 24px #0b0d1066; }
+.chapter-heading p { font-size: 16px; line-height: 1.7; max-width: 650px; margin: 16px auto 0; text-shadow: 0 1px 12px var(--background); }
+.chapter-actions { position: absolute; z-index: 2; bottom: 64px; left: var(--page-gutter); right: var(--page-gutter); display: flex; justify-content: center; align-items: end; gap: 24px; }
+.chapter-actions > .btn,.chapter-services > summary { width: 260px; justify-content: center; min-height: 48px; }
+.chapter-services { position: relative; }
+.chapter-services > summary { list-style: none; padding: 13px 24px; cursor: pointer; font-size: 14px; line-height: 22px; background: #0b0d10aa; border: 1px solid #ffffff99; border-radius: 4px; text-align: center; }
+.chapter-services > summary::-webkit-details-marker { display: none; }
+.chapter-services > div { position: absolute; bottom: 64px; left: 0; right: 0; max-height: 55svh; overflow-y: auto; background: #0b0d10f5; backdrop-filter: blur(16px); padding: 12px 20px; border: 1px solid #ffffff26; border-radius: 4px; }
+.chapter-services a { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 48px; padding: 8px 0; font-size: 14px; line-height: 1.5; }
+.chapter-services a:hover { color: var(--brand); }
+.services-chapter .chapter-background { object-position: center 45%; }
+.installation-chapter .chapter-background { object-position: center; }
+.installation-chapter.is-playing::after { display: none; }
+.installation-player { position: absolute; inset: 72px 0 0; width: 100%; height: calc(100% - 72px); border: 0; background: var(--background); }
+.close-installation { position: absolute; z-index: 4; top: 88px; right: 24px; width: 44px; height: 44px; border-radius: 50%; background: #0b0d10cc; color: var(--white); font-size: 28px; }
+.about-chapter .chapter-background { object-position: center 45%; }
+.client-strip { padding: 40px 0 48px; background: transparent; overflow: clip; }
+.client-strip-heading { max-width: 1280px; margin: 0 auto 24px; padding-inline: var(--page-gutter); display: flex; align-items: center; justify-content: center; gap: 12px; }
+.client-strip-heading p { font-size: 14px; color: var(--muted); margin: 0; }
+.client-strip-heading button { width: 44px; height: 44px; font-size: 17px; color: var(--muted); }
+.client-marquee { overflow: hidden; background: transparent; }
+.client-track { display: flex; width: max-content; animation: client-drift 40s linear infinite; }
+.client-group { display: flex; flex: 0 0 auto; align-items: center; gap: 64px; padding-right: 64px; }
+.client-group img { width: 104px; height: 48px; object-fit: contain; filter: none; opacity: 1; background: transparent; }
+.client-strip.is-paused .client-track,.client-strip:focus-within .client-track,.client-strip:hover .client-track { animation-play-state: paused; }
+@keyframes client-drift { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.compact-faq { padding: 40px var(--page-gutter) 56px; background: var(--background); }
+.compact-faq-wrap { max-width: 1000px; margin: auto; display: grid; grid-template-columns: 1fr 2fr; gap: 64px; align-items: start; }
+.compact-faq h2 { font-size: 22px; font-weight: 400; line-height: 1.4; margin: 14px 0; }
+.compact-faq details { border-bottom: 1px solid #ffffff26; }
+.compact-faq summary { padding: 14px 0; min-height: 48px; cursor: pointer; font-size: 15px; line-height: 1.5; }
+.compact-faq p { font-size: 14px; color: var(--muted); line-height: 1.8; margin: 0; padding-bottom: 20px; }
+@media(max-width:600px) {
+ .v2-hero,.v2-projects,.image-chapter { height: 100svh; min-height: 640px; }
+ .chapter-heading { top: 120px; }
+ .chapter-heading h2 { font-size: 34px; }
+ .chapter-heading p { font-size: 15px; }
+ .chapter-actions { flex-direction: column; align-items: stretch; bottom: 48px; gap: 16px; }
+ .chapter-actions > .btn,.chapter-services,.chapter-services > summary { width: 100%; }
+ .chapter-services > div { max-height: 46svh; }
+ .v2-project-detail { bottom: 90px; width: calc(100% - 96px); justify-content: center; }
+ .client-strip { padding-block: 28px 36px; }
+ .client-group { gap: 40px; padding-right: 40px; }
+ .client-group img { width: 88px; height: 40px; }
+ .compact-faq { padding-block: 32px 40px; }
+ .compact-faq-wrap { grid-template-columns: 1fr; gap: 8px; }
+ .compact-faq h2 { font-size: 20px; }
+ .about-chapter .chapter-background { object-position: 55% center; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .client-track { animation: none; width: 100%; }
+ .client-group { flex-wrap: wrap; justify-content: center; width: 100%; padding: 0 24px; gap: 24px; }
+ .client-group[aria-hidden='true'] { display: none; }
+}
