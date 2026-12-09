@@ -1,0 +1,27 @@
+{
+  "workflow": "User-approved deterministic background extraction; image-editor drafts rejected because fine details changed.",
+  "assets": [
+    {
+      "source": "d244a9d3cc957d23.webp",
+      "output": "seven-stars-transparent.png",
+      "method": "Original RGB unchanged; background pixels receive alpha 0",
+      "rgbUnchanged": true,
+      "transparentPixels": 290576,
+      "size": [
+        768,
+        429
+      ]
+    },
+    {
+      "source": "96c7e5018e5b533f.webp",
+      "output": "oman-transparent.png",
+      "method": "Original RGB unchanged; background pixels receive alpha 0",
+      "rgbUnchanged": true,
+      "transparentPixels": 136182,
+      "size": [
+        400,
+        400
+      ]
+    }
+  ]
+}
