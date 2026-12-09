@@ -4,6 +4,8 @@ import { Arrow } from './Icons';
 import SourceHomepage from './SourceHomepage';
 import source from '@/locales/source-homepage.json';
 
+const terminalCommands=['> next','> aits.init','> scene.load next','> frame.decode next','> buffer.write --ready','> render.commit --next-frame','> display.sync --scene --ready'];
+
 export default function ReferenceContent({lang,t,consult,solution,project}:{lang:'th'|'en';t:Dictionary;consult:()=>void;solution:(index:number)=>void;project:(index:number)=>void}) {
   const [slide,setSlide]=useState(1);
   const [visible,setVisible]=useState(true);
@@ -47,8 +49,8 @@ export default function ReferenceContent({lang,t,consult,solution,project}:{lang
       </div>
       <a className="v2-scroll-cue" href="#solutions" aria-label={copy.down}><span/>↓</a>
     </section>
-    <section id="applications" className="v2-projects" aria-roledescription="carousel" aria-label={thai?'โซลูชันสำหรับทุกพื้นที่':'Solutions for every space'}>
-      <div className="v2-project-visual" data-reveal>{images.map((image,index)=><img key={image.src} className={index===slide?`is-active${previous!==null?' is-decoding':''}`:index===previous?'is-previous':''} onAnimationEnd={event=>{if(event.animationName==='project-decode')setPrevious(null)}} src={image.src} alt={index===slide?names[index]:''} aria-hidden={index!==slide} width="3840" height="2160" loading="lazy"/>)}{previous!==null&&<div className="v2-code-rain" aria-hidden="true">{Array.from({length:36},(_,index)=><span key={index} style={{'--stream-shift':`${(index*17)%55}px`,'--stream-opacity':.35+(index%5)*.13} as CSSProperties}>{Array.from({length:18},(_,row)=>'01AITS:/>{}[]'[(index*7+row*3)%12]).join('\n')}</span>)}</div>}</div>
+    <section id="applications" className={`v2-projects${previous!==null?' is-transitioning':''}`} aria-roledescription="carousel" aria-label={thai?'โซลูชันสำหรับทุกพื้นที่':'Solutions for every space'}>
+      <div className="v2-project-visual" data-reveal>{images.map((image,index)=><img key={image.src} className={index===slide?`is-active${previous!==null?' is-decoding':''}`:index===previous?'is-previous':''} onAnimationEnd={event=>{if(event.animationName==='project-decode')setPrevious(null)}} src={image.src} alt={index===slide?names[index]:''} aria-hidden={index!==slide} width="3840" height="2160" loading="lazy"/>)}</div>{previous!==null&&<div className="v2-terminal" aria-hidden="true">{terminalCommands.map((command,index)=><div className="terminal-command" key={command} style={{'--line':index,'--characters':command.length} as CSSProperties}><span>{command}</span></div>)}</div>}
       <h2 className="v2-section-label" data-reveal>{thai?'โซลูชันสำหรับทุกพื้นที่':'Solutions for every space'}</h2>
       <div className="v2-carousel-controls"><button aria-label={copy.previous} onClick={()=>changeSlide((slide+images.length-1)%images.length)}>←</button><button aria-label={copy.next} onClick={()=>changeSlide((slide+1)%images.length)}>→</button></div>
       <button className="v2-project-detail" onClick={consult}><span aria-live="off">{names[slide]}</span><Arrow/></button>

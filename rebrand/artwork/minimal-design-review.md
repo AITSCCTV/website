@@ -11,3 +11,5 @@ Validation: production static build and TypeScript passed. In-app browser checks
 AITS brand colors, existing fonts, sticky glass navigation, scroll-linked reveal, explicit pause controls and red slide transition remain. The user's request for smaller sections and continuously moving carousels takes precedence over the skill's fixed full-screen and no-carousel defaults.
 
 Pause-control revision: both pause buttons and their state were removed. Carousel arrows and dots remain, with automatic advancement and continuous logo motion.
+
+Terminal-transition revision: seven short, increasingly long monospace command lines enter from the top-right. Each line is right-aligned and clears through a right-to-left gradient mask. The next image reveals from the right after the opening console sequence. The overlay is above the image shade, uses AITS red and Courier monospace, and cleans up after 2.6 seconds. Desktop widths increased from 83px to 334px with a shared right edge; at 320px they increased from 64px to 256px without page overflow. Production build and TypeScript passed.
