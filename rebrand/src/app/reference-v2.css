@@ -279,7 +279,7 @@ html[lang='th'] .v2-section-label { letter-spacing: .25em; font-size: clamp(16px
 .client-strip-heading { max-width: 1280px; margin: 0 auto 24px; padding-inline: var(--page-gutter); display: flex; align-items: center; justify-content: center; gap: 12px; }
 .client-strip-heading p { font-size: 14px; color: var(--muted); margin: 0; }
 .client-strip-heading button { width: 44px; height: 44px; font-size: 17px; color: var(--muted); }
-.client-marquee { overflow: hidden; background: transparent; }
+.client-marquee { max-width: 1920px; margin-inline: auto; overflow: hidden; background: transparent; }
 .client-track { display: flex; width: max-content; animation: client-drift 40s linear infinite; }
 .client-group { display: flex; flex: 0 0 auto; align-items: center; gap: 64px; padding-right: 64px; }
 .client-group img { width: 104px; height: 48px; object-fit: contain; filter: none; opacity: 1; background: transparent; }
