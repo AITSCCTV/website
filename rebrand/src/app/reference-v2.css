@@ -55,13 +55,14 @@ html[lang='th'] .v2-section-label { letter-spacing: .25em; font-size: clamp(16px
 .v2-project-visual img { position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: center 58%; opacity: 0; }
 .v2-project-visual img.is-active { opacity: 1; z-index: 1; }
 .v2-project-visual img.is-previous { opacity: 1; }
-.v2-project-visual img.is-decoding { animation: project-decode 2600ms cubic-bezier(.3,0,.2,1) both; }
-.v2-terminal { position: absolute; z-index: 4; inset: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 7px; padding: clamp(20px,3vw,44px); pointer-events: none; }
-.terminal-command { width: max-content; max-width: 100%; animation: terminal-enter 400ms steps(var(--characters),end) calc(var(--line)*85ms) both; }
-.terminal-command > span { display: block; padding: 6px 10px; color: var(--brand); background: #0b0d10e8; font-family: 'Courier New',Courier,monospace; font-size: clamp(13px,1.2vw,17px); font-weight: 700; line-height: 1.3; letter-spacing: .015em; white-space: pre; text-shadow: 0 0 10px #e31b2344; mask-image: linear-gradient(90deg,#ffffff 0%,#ffffff 33.333%,transparent 66.667%,transparent 100%); mask-size: 300% 100%; mask-position: 0% 0; mask-repeat: no-repeat; animation: terminal-clear 750ms linear calc(1450ms + var(--line)*35ms) both; }
+.v2-project-visual img.is-decoding { animation: project-decode 2600ms steps(1,end) both; }
+.v2-terminal { position: absolute; z-index: 4; inset: 0; display: grid; grid-template-rows: repeat(18,minmax(0,1fr)); grid-template-columns: minmax(0,1fr); justify-items: end; padding: clamp(16px,2vw,28px); pointer-events: none; isolation: isolate; }
+.v2-terminal::before { content: ''; position: absolute; z-index: -1; inset: 0; background: var(--background); animation: terminal-cover 2600ms steps(18,end) both; }
+.terminal-command { width: max-content; max-width: 100%; align-self: center; overflow: hidden; animation: terminal-enter 350ms steps(var(--characters),end) calc(var(--line)*65ms) both; }
+.terminal-command > span { display: block; float: right; width: max-content; padding: 2px 6px; color: var(--brand); background: #0b0d10f2; font-family: 'Courier New',Courier,monospace; font-size: clamp(12px,1.05vw,15px); font-weight: 700; line-height: 1.25; letter-spacing: .01em; white-space: pre; }
 @keyframes terminal-enter { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(0); } }
-@keyframes terminal-clear { from { mask-position: 0% 0; opacity: 1; } to { mask-position: 100% 0; opacity: 0; } }
-@keyframes project-decode { 0%,38% { clip-path: inset(0 0 0 100%); } 88%,100% { clip-path: inset(0); } }
+@keyframes terminal-cover { 0% { clip-path: polygon(100% 0,100% 0,100% 0,100% 0); } 65% { clip-path: polygon(0 0,100% 0,100% 100%,20% 100%); } 85%,100% { clip-path: polygon(0 0,100% 0,100% 100%,0 100%); } }
+@keyframes project-decode { 0%,99.999% { clip-path: inset(0 0 0 100%); } 100% { clip-path: inset(0); } }
 .v2-projects::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg,var(--v2-ink),transparent 35%,transparent 68%,var(--v2-ink)); }
 .v2-projects > .v2-section-label { padding-top: clamp(32px,3vw,48px); }
 .v2-carousel-controls { position: absolute; z-index: 3; top: 50%; left: 4%; right: 4%; display: flex; justify-content: space-between; transform: translateY(-50%); pointer-events: none; }
@@ -366,4 +367,9 @@ html[lang='th'] .v2-section-label { letter-spacing: .25em; font-size: clamp(16px
 
 @media(prefers-reduced-motion:reduce) { .client-group img[aria-hidden="true"] { display: none; } }
 
-@media(max-width:600px) { .v2-projects.is-transitioning > .v2-section-label { visibility: hidden; } .v2-terminal { gap: 5px; } .terminal-command > span { padding: 5px 8px; } }
+@media(max-width:600px) { .v2-projects.is-transitioning > .v2-section-label { visibility: hidden; }  }
+
+/* Soft, non-interactive seams; no added layout height or blurred content blocks. */
+.section-blend { position: relative; z-index: 5; height: 0; pointer-events: none; }
+.section-blend::before { content: ''; position: absolute; inset-inline: 0; top: calc(clamp(40px,5vw,72px) / -2); height: clamp(40px,5vw,72px); background: linear-gradient(180deg,transparent,#0b0d1073 50%,transparent); backdrop-filter: blur(9px); -webkit-backdrop-filter: blur(9px); mask-image: linear-gradient(180deg,transparent,#ffffff 35%,#ffffff 65%,transparent); }
+@media(max-width:600px) { .client-strip { padding-block: 32px; } }

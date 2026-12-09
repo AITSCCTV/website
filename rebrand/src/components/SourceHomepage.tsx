@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import source from '@/locales/source-homepage.json';
+import SectionBlend from './SectionBlend';
 
 type Props={lang:'th'|'en';consult:()=>void};
 const compactFAQ={
@@ -16,18 +17,22 @@ export default function SourceHomepage({lang,consult}:Props){
    <div className="chapter-heading" data-reveal><h2>{th?'เทคโนโลยีสำหรับทุกพื้นที่':'Technology for every space'}</h2><p>{th?'กล้องวงจรปิด · เครือข่าย · บ้านอัจฉริยะ':'CCTV · Networks · Smart home'}</p></div>
    <div className="chapter-actions" data-reveal data-reveal-anchor="section"><button className="btn" data-magnetic onClick={consult}>{th?'ปรึกษาทีมงาน':'Contact AITS'}</button><details className="chapter-services"><summary>{th?'ดูบริการทั้งหมด':'View all services'}</summary><div>{content[3].cards.map((card,i)=><a href={card.href} key={i}>{card.title}<span aria-hidden="true">↗</span></a>)}</div></details></div>
   </section>
+  <SectionBlend/>
   <div id="clients" className="client-strip" role="region" aria-label={th?'ลูกค้าที่ไว้วางใจ AITS':'Clients who trust AITS'}>
    <div className="client-strip-heading"><p>{th?'ลูกค้าที่ไว้วางใจ AITS':'Trusted by our clients'}</p></div>
    <div className="client-marquee"><div className="client-track">{[0,1].map(copy=><div className="client-group" key={copy} aria-hidden={copy===1?true:undefined}>{[...logos,...logos].map((logo,i)=><img key={i} src={logo.src} alt={copy===0&&i<logos.length?logo.alt:''} aria-hidden={i>=logos.length?true:undefined} width="104" height="48" loading="lazy"/>)}</div>)}</div></div>
   </div>
+  <SectionBlend/>
   <section id="projects" className="installation-panel">
    <div className="editorial-wrap"><div className="editorial-copy" data-reveal><h2>{th?'มาตรฐานการติดตั้ง':'Installation standards'}</h2><p>{th?'ตรวจสอบทุกงาน ก่อนส่งมอบ':'Checked before every handover'}</p></div>
    <div className="installation-media" data-reveal>{playing?<><iframe src="https://www.youtube-nocookie.com/embed/hw9GWGKO_yU?autoplay=1&rel=0&playsinline=1" title={th?'มาตรฐานการติดตั้ง AITS':'AITS installation standards'} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen referrerPolicy="strict-origin-when-cross-origin"/><button className="close-installation" onClick={()=>setPlaying(false)} aria-label={th?'ปิดวิดีโอ':'Close video'}>×</button></>:<button className="installation-trigger" onClick={()=>setPlaying(true)} aria-label={th?'เล่นวิดีโอมาตรฐานการติดตั้ง':'Play installation video'}><img src="/website/images/source/installation-video.webp" alt="" width="640" height="360" loading="lazy"/><span>{th?'เล่นวิดีโอ':'Play video'} ▷</span></button>}</div></div>
   </section>
+  <SectionBlend/>
   <section id="company" className="about-panel">
    <div className="editorial-wrap"><div className="editorial-copy" data-reveal><h2>{th?'เกี่ยวกับ AITS':'About AITS'}</h2><p>{th?'ออกแบบและติดตั้งระบบ ด้วยประสบการณ์กว่า 20 ปี':'System design and installation. Over 20 years of experience.'}</p><button className="btn" data-magnetic onClick={consult}>{th?'ปรึกษาโครงการของคุณ':'Discuss your project'}</button></div>
    <img className="about-photograph" src={content[4].images[1]?.src||content[4].images[0].src} alt={th?'ทีมงาน AITS ตรวจสอบหน้างานติดตั้ง':'AITS team inspecting an installation site'} width="500" height="700" loading="lazy" data-reveal/></div>
   </section>
+  <SectionBlend/>
   <aside id="faq" className="compact-faq" aria-labelledby="compact-faq-title"><div className="compact-faq-wrap" data-reveal><h2 id="compact-faq-title">{th?'คำถามที่พบบ่อย':'A few questions'}</h2><div>{compactFAQ[lang].map((f,i)=><details key={i}><summary>{f.q}</summary><p>{f.a}</p></details>)}</div></div></aside>
  </>;
 }
