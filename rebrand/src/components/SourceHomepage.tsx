@@ -7,7 +7,6 @@ const compactFAQ={
  en:[{q:'How do I arrange an installation?',a:'Tell us about your property and the areas to monitor. Our team assesses the site and recommends a suitable system.'},{q:'Can I view cameras on my phone?',a:'Compatible cameras support phone viewing and alerts. Our team helps configure the system.'},{q:'How is installation priced?',a:'Pricing depends on camera count, equipment, wiring and site conditions. Contact our team for an assessment.'},{q:'Is after-sales support available?',a:'AITS provides after-sales support and ongoing maintenance. Ask our team about the terms for your system.'}]
 };
 export default function SourceHomepage({lang,consult}:Props){
- const [logosPaused,setLogosPaused]=useState(false);
  const [playing,setPlaying]=useState(false);
  const th=lang==='th',content=source[lang];
  const logos=content[5].images.map(logo=>({...logo,src:logo.src.replace('d244a9d3cc957d23.webp','seven-stars-transparent.png').replace('96c7e5018e5b533f.webp','oman-transparent.png')}));
@@ -17,8 +16,8 @@ export default function SourceHomepage({lang,consult}:Props){
    <div className="chapter-heading" data-reveal><h2>{th?'เทคโนโลยีสำหรับทุกพื้นที่':'Technology for every space'}</h2><p>{th?'กล้องวงจรปิด · เครือข่าย · บ้านอัจฉริยะ':'CCTV · Networks · Smart home'}</p></div>
    <div className="chapter-actions" data-reveal data-reveal-anchor="section"><button className="btn" data-magnetic onClick={consult}>{th?'ปรึกษาทีมงาน':'Contact AITS'}</button><details className="chapter-services"><summary>{th?'ดูบริการทั้งหมด':'View all services'}</summary><div>{content[3].cards.map((card,i)=><a href={card.href} key={i}>{card.title}<span aria-hidden="true">↗</span></a>)}</div></details></div>
   </section>
-  <div id="clients" className={`client-strip${logosPaused?' is-paused':''}`} role="region" aria-label={th?'ลูกค้าที่ไว้วางใจ AITS':'Clients who trust AITS'}>
-   <div className="client-strip-heading"><p>{th?'ลูกค้าที่ไว้วางใจ AITS':'Trusted by our clients'}</p><button onClick={()=>setLogosPaused(!logosPaused)} aria-pressed={logosPaused} aria-label={logosPaused?(th?'เล่นแอนิเมชันโลโก้':'Play logo animation'):(th?'พักแอนิเมชันโลโก้':'Pause logo animation')}>{logosPaused?'▷':'Ⅱ'}</button></div>
+  <div id="clients" className="client-strip" role="region" aria-label={th?'ลูกค้าที่ไว้วางใจ AITS':'Clients who trust AITS'}>
+   <div className="client-strip-heading"><p>{th?'ลูกค้าที่ไว้วางใจ AITS':'Trusted by our clients'}</p></div>
    <div className="client-marquee"><div className="client-track">{[0,1].map(copy=><div className="client-group" key={copy} aria-hidden={copy===1?true:undefined}>{[...logos,...logos].map((logo,i)=><img key={i} src={logo.src} alt={copy===0&&i<logos.length?logo.alt:''} aria-hidden={i>=logos.length?true:undefined} width="104" height="48" loading="lazy"/>)}</div>)}</div></div>
   </div>
   <section id="projects" className="installation-panel">

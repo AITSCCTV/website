@@ -6,7 +6,6 @@ import source from '@/locales/source-homepage.json';
 
 export default function ReferenceContent({lang,t,consult,solution,project}:{lang:'th'|'en';t:Dictionary;consult:()=>void;solution:(index:number)=>void;project:(index:number)=>void}) {
   const [slide,setSlide]=useState(1);
-  const [paused,setPaused]=useState(false);
   const [visible,setVisible]=useState(true);
   const [reduced,setReduced]=useState(false);
   const [previous,setPrevious]=useState<number|null>(null);
@@ -26,10 +25,10 @@ export default function ReferenceContent({lang,t,consult,solution,project}:{lang
     return ()=>{media.removeEventListener('change',update);document.removeEventListener('visibilitychange',visibility)};
   },[]);
   useEffect(()=>{
-    if(paused||!visible||reduced||previous!==null) return;
+    if(!visible||reduced||previous!==null) return;
     const timer=window.setTimeout(()=>{if(!document.hidden)changeSlide((slide+1)%images.length)},6000);
     return ()=>window.clearTimeout(timer);
-  },[slide,previous,paused,visible,reduced,images.length]);
+  },[slide,previous,visible,reduced,images.length]);
   const thai=lang==='th';
   const copy=thai ? {
     quote:'ขอใบเสนอราคา',video:'ชมวิดีโอ',solutions:'โซลูชันของเรา',security:'ความปลอดภัย\nเพื่อชีวิตยุคใหม่',safe:'ปลอดภัย  /  อัจฉริยะ  /  เชื่อมต่อ',why:'ทำไมต้อง AITS',benefits:['ออกแบบอย่างมืออาชีพ','ติดตั้งอย่างมีคุณภาพ','ดูแลและให้คำปรึกษา','มั่นคงในระยะยาว'],recent:'โครงการของเรา',lead:'สร้างพื้นที่ที่ปลอดภัยและชาญฉลาดไปด้วยกัน',cta:'โซลูชันที่ใช่ เริ่มได้วันนี้',next:'โครงการถัดไป',previous:'โครงการก่อนหน้า',down:'ดูโซลูชันของเรา',tag:'สมาร์ทโฮม  /  ความปลอดภัย  /  เครือข่าย  /  AI'
@@ -52,8 +51,7 @@ export default function ReferenceContent({lang,t,consult,solution,project}:{lang
       <div className="v2-project-visual" data-reveal>{images.map((image,index)=><img key={image.src} className={index===slide?`is-active${previous!==null?' is-decoding':''}`:index===previous?'is-previous':''} onAnimationEnd={event=>{if(event.animationName==='project-decode')setPrevious(null)}} src={image.src} alt={index===slide?names[index]:''} aria-hidden={index!==slide} width="3840" height="2160" loading="lazy"/>)}{previous!==null&&<div className="v2-code-rain" aria-hidden="true">{Array.from({length:36},(_,index)=><span key={index} style={{'--stream-shift':`${(index*17)%55}px`,'--stream-opacity':.35+(index%5)*.13} as CSSProperties}>{Array.from({length:18},(_,row)=>'01AITS:/>{}[]'[(index*7+row*3)%12]).join('\n')}</span>)}</div>}</div>
       <h2 className="v2-section-label" data-reveal>{thai?'โซลูชันสำหรับทุกพื้นที่':'Solutions for every space'}</h2>
       <div className="v2-carousel-controls"><button aria-label={copy.previous} onClick={()=>changeSlide((slide+images.length-1)%images.length)}>←</button><button aria-label={copy.next} onClick={()=>changeSlide((slide+1)%images.length)}>→</button></div>
-      <button className="v2-project-detail" onClick={consult}><span aria-live={paused?"polite":"off"}>{names[slide]}</span><Arrow/></button>
-      <button className="carousel-autoplay" onClick={()=>setPaused(!paused)} aria-pressed={paused} aria-label={paused?(thai?'เล่นสไลด์อัตโนมัติ':'Play slideshow'):(thai?'พักสไลด์อัตโนมัติ':'Pause slideshow')}>{paused?'▷':'Ⅱ'}</button>
+      <button className="v2-project-detail" onClick={consult}><span aria-live="off">{names[slide]}</span><Arrow/></button>
       <div className="v2-carousel-dots">{images.map((image,index)=><button key={image.src} aria-label={names[index]} aria-pressed={slide===index} onClick={()=>changeSlide(index)}/>)}</div>
     </section>
     <SourceHomepage lang={lang} consult={consult}/>
