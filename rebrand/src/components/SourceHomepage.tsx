@@ -29,8 +29,8 @@ export default function SourceHomepage({lang,consult}:Props){
   </section>
   <SectionBlend/>
   <section id="company" className="about-panel">
-   <div className="editorial-wrap"><div className="editorial-copy" data-reveal><h2>{th?'เกี่ยวกับ AITS':'About AITS'}</h2><p>{th?'ออกแบบและติดตั้งระบบ ด้วยประสบการณ์กว่า 20 ปี':'System design and installation. Over 20 years of experience.'}</p><button className="btn" data-magnetic onClick={consult}>{th?'ปรึกษาโครงการของคุณ':'Discuss your project'}</button></div>
-   <img className="about-photograph" src={content[4].images[1]?.src||content[4].images[0].src} alt={th?'ทีมงาน AITS ตรวจสอบหน้างานติดตั้ง':'AITS team inspecting an installation site'} width="500" height="700" loading="lazy" data-reveal/></div>
+   <div className="editorial-wrap"><div className="editorial-copy" data-reveal><h2>{th?'เกี่ยวกับ AITS':'About AITS'}</h2><p className="about-experience"><strong>20<span>+</span></strong><span>{th?'ปีแห่งประสบการณ์':'years of experience'}</span></p><p>{th?'ออกแบบ ติดตั้ง และดูแลระบบ โดยทีมงาน AITS':'System design, installation and support by the AITS team.'}</p><button className="btn" data-magnetic onClick={consult}>{th?'ปรึกษาโครงการของคุณ':'Discuss your project'}</button></div>
+   <div className="about-portrait" data-reveal><div className="about-photo-crop"><img className="about-photograph" src={content[4].images[1]?.src||content[4].images[0].src} alt={th?'ทีมงาน AITS ตรวจสอบหน้างานติดตั้ง':'AITS team inspecting an installation site'} width="500" height="700" loading="lazy" data-source="client" data-subject="AITS installation team"/></div></div></div>
   </section>
   <SectionBlend/>
   <aside id="faq" className="compact-faq" aria-labelledby="compact-faq-title"><div className="compact-faq-wrap" data-reveal><h2 id="compact-faq-title">{th?'คำถามที่พบบ่อย':'A few questions'}</h2><div>{compactFAQ[lang].map((f,i)=><details key={i}><summary>{f.q}</summary><p>{f.a}</p></details>)}</div></div></aside>
