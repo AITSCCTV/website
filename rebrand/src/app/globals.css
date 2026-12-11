@@ -1227,7 +1227,6 @@ html { scroll-padding-top: 0; }
 .nav-group > button:hover .nav-label::after, .nav-group > button:focus-visible .nav-label::after, .nav-group > button[aria-expanded='true'] .nav-label::after, .dropdown button:hover > span::after, .dropdown button:focus-visible > span::after, .dropdown button[aria-current='true'] > span::after, .dropdown button[aria-pressed='true'] > span::after { transform: scaleX(1); }
 .dropdown button:hover, .dropdown button:focus, .dropdown button[aria-current='true'], .dropdown button[aria-pressed='true'] { background: transparent; color: white; }
 .dropdown::before { content: ''; position: absolute; left: 0; right: 0; top: -10px; height: 10px; }
-.navigation > div > a:hover, .navigation > div:not(.nav-group) > button:hover { text-decoration: underline; text-decoration-color: var(--brand); text-decoration-thickness: 3px; text-underline-offset: 7px; }
 .navigation .nav-group > button { text-decoration: none; }
 html { scrollbar-width: none; }
 html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; width: 0; height: 0; }
