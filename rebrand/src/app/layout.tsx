@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     alternateLocale: ["en_US"],
-    images: [{ url: "/website/images/hero-v2.webp", width: 3840, height: 2160 }],
+    images: [{ url: "/website/images/hero-aits-building.webp", width: 1706, height: 960 }],
   },
   other: {
     "page-type": "service",

@@ -40,7 +40,7 @@ export default function ReferenceContent({lang,t,consult,solution,project}:{lang
   } : {quote:'Get a Quote',video:'Watch Video',solutions:'OUR SOLUTIONS',security:'Security\nfor Modern Living',safe:'SAFE  /  SMART  /  CONNECTED',why:'WHY AITS',benefits:['Professional Design','Quality Installation','Reliable Support','Long-Term Stability'],recent:'RECENT PROJECTS',lead:"LET’S BUILD A SAFER, SMARTER SPACE",cta:'GET YOUR SOLUTION TODAY',next:'Next project',previous:'Previous project',down:'Explore our solutions',tag:'SMART HOME  /  SECURITY  /  NETWORK  /  AI'};
   return <main id="main" className="reference-v2">
     <section id="home" className="v2-hero" data-enter>
-      <img className="v2-background" src="/website/images/hero-v2.webp" width="3840" height="2160" alt="" fetchPriority="high"/>
+      <img className="v2-background" src="/website/images/hero-aits-building.webp" width="1706" height="960" alt="" fetchPriority="high"/>
       <div className="v2-hero-copy">
         <p className="v2-kicker">AITS CCTV</p>
         <h1>{thai?'กล้องวงจรปิดและบ้านอัจฉริยะ':'CCTV & Smart Home'}</h1>
