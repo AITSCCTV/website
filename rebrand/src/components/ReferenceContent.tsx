@@ -57,7 +57,7 @@ export default function ReferenceContent({lang,t,consult,solution,project}:{lang
       <h2 className="v2-section-label" data-reveal>{thai?'โซลูชันสำหรับทุกพื้นที่':'Solutions for every space'}</h2>
       <div className="v2-carousel-controls"><button aria-label={copy.previous} onClick={()=>changeSlide((slide+images.length-1)%images.length)}>←</button><button aria-label={copy.next} onClick={()=>changeSlide((slide+1)%images.length)}>→</button></div>
       <button className="v2-project-detail" onClick={consult}><span aria-live="off">{names[slide]}</span><Arrow/></button>
-      <div className="v2-carousel-dots">{images.map((image,index)=><button key={image.src} aria-label={names[index]} aria-pressed={slide===index} onClick={()=>changeSlide(index)}/>)}</div>
+      <div className="v2-carousel-progress" aria-hidden="true"><span key={`${slide}-${previous===null}-${visible}-${reduced}`} className={previous===null&&visible&&!reduced?'is-counting':''} style={{transform:`scaleX(${previous!==null||reduced?1:0})`}}/></div>
     </section>
     <SectionBlend/>
     <SourceHomepage lang={lang} consult={consult}/>
