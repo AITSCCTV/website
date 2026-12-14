@@ -23,16 +23,18 @@ export default function SourceHomepage({lang,consult}:Props){
    <div className="client-marquee"><div className="client-track">{[0,1].map(copy=><div className="client-group" key={copy} aria-hidden={copy===1?true:undefined}>{[...logos,...logos].map((logo,i)=><img key={i} src={logo.src} alt={copy===0&&i<logos.length?logo.alt:''} aria-hidden={i>=logos.length?true:undefined} width="104" height="48" loading="lazy"/>)}</div>)}</div></div>
   </div>
   <SectionBlend/>
-  <section id="projects" className="installation-panel">
+  <section id="projects" className="installation-panel has-section-background">
+   <img className="section-backdrop" src="/website/images/installation-background.webp" alt="" width="1706" height="960" loading="lazy"/>
    <div className="editorial-wrap"><div className="editorial-copy" data-reveal><h2>{th?'มาตรฐานการติดตั้ง':'Installation standards'}</h2><p>{th?'ตรวจสอบทุกงาน ก่อนส่งมอบ':'Checked before every handover'}</p></div>
    <div className="installation-media" data-reveal>{playing?<><iframe src="https://www.youtube-nocookie.com/embed/hw9GWGKO_yU?autoplay=1&rel=0&playsinline=1" title={th?'มาตรฐานการติดตั้ง AITS':'AITS installation standards'} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen referrerPolicy="strict-origin-when-cross-origin"/><button className="close-installation" onClick={()=>setPlaying(false)} aria-label={th?'ปิดวิดีโอ':'Close video'}>×</button></>:<button className="installation-trigger" onClick={()=>setPlaying(true)} aria-label={th?'เล่นวิดีโอมาตรฐานการติดตั้ง':'Play installation video'}><img src="/website/images/source/installation-video.webp" alt="" width="640" height="360" loading="lazy"/><span>{th?'เล่นวิดีโอ':'Play video'} ▷</span></button>}</div></div>
   </section>
   <SectionBlend/>
-  <section id="company" className="about-panel">
+  <section id="company" className="about-panel has-section-background">
+   <img className="section-backdrop" src="/website/images/about-background.webp" alt="" width="1706" height="960" loading="lazy"/>
    <div className="editorial-wrap"><div className="editorial-copy" data-reveal><h2>{th?'เกี่ยวกับ AITS':'About AITS'}</h2><p className="about-experience"><strong>20<span>+</span></strong><span>{th?'ปีแห่งประสบการณ์':'years of experience'}</span></p><p>{th?'ออกแบบ ติดตั้ง และดูแลระบบ โดยทีมงาน AITS':'System design, installation and support by the AITS team.'}</p><button className="btn" data-magnetic onClick={consult}>{th?'ปรึกษาโครงการของคุณ':'Discuss your project'}</button></div>
    <div className="about-portrait" data-reveal><div className="about-photo-crop"><img className="about-photograph" src={content[4].images[1]?.src||content[4].images[0].src} alt={th?'ทีมงาน AITS ตรวจสอบหน้างานติดตั้ง':'AITS team inspecting an installation site'} width="500" height="700" loading="lazy" data-source="client" data-subject="AITS installation team"/></div></div></div>
   </section>
   <SectionBlend/>
-  <aside id="faq" className="compact-faq" aria-labelledby="compact-faq-title"><div className="compact-faq-wrap" data-reveal><h2 id="compact-faq-title">{th?'คำถามที่พบบ่อย':'A few questions'}</h2><div>{compactFAQ[lang].map((f,i)=><details key={i}><summary>{f.q}</summary><p>{f.a}</p></details>)}</div></div></aside>
+  <aside id="faq" className="compact-faq has-section-background" aria-labelledby="compact-faq-title"><img className="section-backdrop" src="/website/images/faq-background.webp" alt="" width="1672" height="941" loading="lazy"/><div className="compact-faq-wrap" data-reveal><h2 id="compact-faq-title">{th?'คำถามที่พบบ่อย':'A few questions'}</h2><div>{compactFAQ[lang].map((f,i)=><details key={i}><summary>{f.q}</summary><p>{f.a}</p></details>)}</div></div></aside>
  </>;
 }

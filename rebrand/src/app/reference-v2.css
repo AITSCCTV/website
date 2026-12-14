@@ -400,3 +400,12 @@ html[lang='th'] .v2-section-label { letter-spacing: .25em; font-size: clamp(16px
  .about-panel .about-experience { margin-bottom: 20px; }
  .about-panel .editorial-copy h2 { margin-bottom: 20px; }
 }
+
+/* Client-supplied architectural backdrops, shaded beneath the existing content. */
+.has-section-background { position: relative; isolation: isolate; background: var(--background); }
+.section-backdrop { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; pointer-events: none; }
+.has-section-background::before { content: ''; position: absolute; z-index: -1; inset: 0; pointer-events: none; background: linear-gradient(180deg,#0b0d10bf,transparent 25%,transparent 75%,#0b0d10bf),#0b0d109e; }
+.has-section-background .editorial-copy > p:not(.about-experience), .has-section-background .about-experience > span, .has-section-background.compact-faq p { color: #E5E7EB; }
+.compact-faq.has-section-background .section-backdrop { object-position: center 60%; }
+.compact-faq.has-section-background::before { background: #0b0d10c9; }
+.compact-faq.has-section-background details { border-bottom-color: #ffffff40; }
