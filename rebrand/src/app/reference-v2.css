@@ -54,16 +54,16 @@ html[lang='th'] .v2-section-label { letter-spacing: .25em; font-size: clamp(16px
 .v2-project-visual { position: absolute; inset: 0; pointer-events: none; }
 .v2-project-visual img { position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: center 58%; opacity: 0; }
 .v2-project-visual img.is-active { opacity: 1; z-index: 1; }
-.v2-project-visual img.is-previous { opacity: 1; animation: project-exit 2600ms linear both; }
-.v2-project-visual img.is-decoding { animation: project-decode 2600ms linear both; }
-.v2-terminal { position: absolute; z-index: 4; inset: 0; display: grid; grid-template-columns: repeat(48,minmax(0,1fr)); overflow: hidden; pointer-events: none; background: transparent; }
-.matrix-column { position: relative; align-self: start; justify-self: center; writing-mode: vertical-rl; text-orientation: upright; white-space: pre; color: var(--brand); font-family: 'Courier New',Courier,monospace; font-size: clamp(12px,1.15vw,17px); font-weight: 700; line-height: 1; letter-spacing: .22em; text-shadow: 0 0 7px #e31b2399; background: transparent; animation: matrix-fall var(--fall-duration) linear var(--delay) both; mask-image: linear-gradient(180deg,transparent,#000 38%,#000); }
+.v2-project-visual img.is-previous { opacity: 1; }
+.v2-project-visual img.is-decoding { animation: project-decode 1800ms linear both; }
+.v2-terminal { position: absolute; z-index: 4; inset: 0; display: grid; grid-template-columns: repeat(48,minmax(0,1fr)); overflow: hidden; pointer-events: none; background: transparent; animation: matrix-uncover 1800ms linear both; }
+.matrix-column { position: relative; align-self: start; justify-self: center; height: 100%; writing-mode: vertical-rl; text-orientation: upright; white-space: pre; color: var(--brand); font-family: 'Courier New',Courier,monospace; font-size: clamp(12px,1.15vw,17px); font-weight: 700; line-height: 1; letter-spacing: .22em; text-shadow: 0 0 7px #e31b2399; background: transparent; animation: matrix-fall 650ms linear var(--delay) both; }
 .matrix-column > span { animation: matrix-code 180ms steps(1,end) infinite; }
 .matrix-column .matrix-alternate { position: absolute; inset: 0; animation-direction: reverse; }
 @keyframes matrix-code { 0%,49.999% { visibility: visible; } 50%,100% { visibility: hidden; } }
-@keyframes matrix-fall { from { transform: translateY(-105%); } to { transform: translateY(calc(70svh + 100%)); } }
-@keyframes project-decode { from { transform: translateY(-100%); } to { transform: translateY(0); } }
-@keyframes project-exit { from { transform: translateY(0); } to { transform: translateY(100%); } }
+@keyframes matrix-fall { from { transform: translateY(-105%); } to { transform: translateY(0); } }
+@keyframes matrix-uncover { 0%,45% { clip-path: inset(0); } 100% { clip-path: inset(100% 0 0); } }
+@keyframes project-decode { 0%,45% { clip-path: inset(0 0 100%); } 100% { clip-path: inset(0); } }
 @media(max-width:600px) { .v2-terminal { grid-template-columns: repeat(24,minmax(0,1fr)); } .matrix-column:nth-child(n+25) { display: none; } }
 .v2-projects::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg,var(--v2-ink),transparent 35%,transparent 68%,var(--v2-ink)); }
 .v2-projects > .v2-section-label { padding-top: clamp(32px,3vw,48px); }
@@ -73,9 +73,12 @@ html[lang='th'] .v2-section-label { letter-spacing: .25em; font-size: clamp(16px
 .v2-carousel-controls button:first-child:hover { transform: translateX(-4px); }
 .v2-project-detail { position: absolute; z-index: 3; left: 7.6%; bottom: 3vw; display: flex; align-items: center; gap: 18px; font-size: clamp(12px,1.05vw,16px); padding: 10px 0; }
 .v2-project-detail:hover { text-decoration: underline; text-decoration-color: #e31b23; text-underline-offset: 6px; }
-.v2-carousel-progress { position: absolute; z-index: 3; left: 50%; bottom: 36px; transform: translateX(-50%); width: clamp(140px,18vw,220px); height: 3px; overflow: hidden; background: #ffffff38; pointer-events: none; }
-.v2-carousel-progress > span { display: block; height: 100%; background: var(--brand); transform-origin: left; }
-.v2-carousel-progress > .is-counting { animation: carousel-countdown 6000ms linear both; }
+.v2-carousel-progress { position: absolute; z-index: 5; left: 50%; bottom: 16px; transform: translateX(-50%); width: clamp(180px,24vw,280px); display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; }
+.v2-carousel-progress button { display: flex; align-items: center; height: 44px; padding: 0; background: transparent; }
+.carousel-bar { display: block; width: 100%; height: 3px; overflow: hidden; background: #ffffff4d; }
+.carousel-bar > span { display: block; height: 100%; background: var(--brand); transform-origin: left; }
+.carousel-bar > .is-counting { animation: carousel-countdown 3000ms linear both; }
+.v2-carousel-progress button:hover .carousel-bar, .v2-carousel-progress button:focus-visible .carousel-bar { background: #ffffff88; }
 @keyframes carousel-countdown { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 .v2-contact { text-align: center; padding: clamp(48px,4vw,64px) 8% clamp(56px,5vw,80px); min-height: 16vw; background: var(--v2-ink); isolation: isolate; }
 .v2-contact > div:first-child { position: relative; z-index: 1; }
@@ -411,4 +414,4 @@ html[lang='th'] .v2-section-label { letter-spacing: .25em; font-size: clamp(16px
 .compact-faq.has-section-background::before { background: #0b0d10c9; }
 .compact-faq.has-section-background details { border-bottom-color: #ffffff40; }
 
-@media(prefers-reduced-motion:reduce) { .v2-project-visual img.is-previous { animation: none; } .v2-carousel-progress > .is-counting { animation: none; transform: scaleX(1); } }
+@media(prefers-reduced-motion:reduce) { .v2-project-visual img.is-previous { animation: none; } .carousel-bar > .is-counting { animation: none; transform: scaleX(1); } }
